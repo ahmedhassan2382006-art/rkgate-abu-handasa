@@ -1,0 +1,4071 @@
+i‏ إلهندسية 
+
+
+ENGINEERINGVILLAGE 
+
+
+Microsoft® 
+
+
+J Visual StUQIO xer 
+
+
+www. learn-barmaga. com | “جaرڊll‎ plî | www. facebook. com/barmej . dz 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+نسخته الإلكترونية ويمكنك آن تنشّره بشکل کامل 
+او جزء منه بشرط ذكر المصدر. 
+
+
+هذا الكتاب حر ومخصص للتوزيع المجاني في 
+
+
+جميع الحقوق محفوظة لدى مؤسسة القرية 
+
+الهندسية ولا يجوز استخدام هذا الكتاب باي 
+صورة تجارية دون موافقة خطية من الناشر. ومن 
+
+يخالف ذلك يعرض نفسه للمساءلة القانونية 
+
+
+الطبعة الأولص ۲١٠0١‏ 
+
+
+WWWw.ev-center.COMm 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pمlî‎ | www. facebook. com/barmej . dz 
+
+
+الإشراف العام 
+فهد السيابي 
+
+
+اعداد 
+شیذخة [ نذري 
+
+
+التدقيق و المراجعة 
+وائل المغيرمي 
+
+
+التصميم والإخراج الفني 
+شهرة المندري 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+أعزاءنا مبرمجي المستقبل في كل مکكان» 
+
+
+يسرنا أن نهديكم هذا الكتاب ليكون شعلة لدريكم وخطوتكم الأولی 
+في عالم برمجة الفيجوال بيسك. 
+
+
+تم إطلاق هذا الكتاب بشكل حر ومجاني تحت رخصة المشعاع 
+الإبداعي ضمن مبادرة #القرية_الهندسية لإثراء المحتوى العربي 
+بالكتب التطبيقية المبسطة في مجال البرمجة. نسأل الله أن يجعل 
+هذا العمل فاتحة الطريق لتطوير مهارات الكثير من المبرمجين العرب 
+المبدعين. 
+
+
+ولنعمل بجد للتحول من مجتمع مستهلك للتكنولوجيا إل مجتمع 
+
+
+تحياتنا الحارة 
+فريق العمل 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+تعتبر لغة الفيجوال بيسك من إحدى وأقوى اللغات في عالم البرمجيات 
+التي تعمل تحت بيئة مايكروسوفت ويندوز والتي تساهم في إنشاء 
+وتطوير التطبيقات والبرامج الصغيرة والمتوسطة والكبيرة التي تخدم 
+سوق العمل من اجل تسريع العديد من العمليات التجارية. والفيجوال 
+بيسك لغة يسهل التعامل معها بعكس لغات البرمجة الأخرى لذلك 
+يمكن أن يتعامل معاها آي شخص من الفثات المختلفة بسهولة 
+
+
+للأسباب التالية : 
+
+
+J =‏ 0 ر رر 
+لأنها تعرفهم ببيئة التطوير المتكاملة الخاصة بهاء وتفسر لهم كل ما 
+يحتاجونه للبرمجة الفعلية من أوامر برمجية ودوال وتوابع مع شرح 
+النماذج والأدوات المستخدمة فيها. وبالتالي اكتساب الخبرة في إنشاء 
+البرامج والتطبيقات الصغيرة والمتوسطة مثل برمجة الآلة الحاسبة. 
+
+
+لأنها تحقق لهم قفزة نوعية إلى مواضيع متقدمة في البرمجة 
+بالاتصال مع نظام قواعد البيانات 5٤5ة38ة0.‏ وإنشاء تطبيقات 
+
+
+متقدمة مثل برامج المحاسبة وبرامج إدارة الموارد البشرية وغيرها. 
+
+
+5 للد مين 
+
+
+الذين يصلون إلى مرحلة الإحترافية في الفيجوال بيسك وبرمجة 
+التطبيقات والبرامج المعقدة بالإضافة إلى إنشاء مواقع ويب. 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+© 
+
+
+الدرس الأول 
+
+
+آنواع لغات البرمجة (5s٤u29اL2۸9 (Progra ^ mi^9‏ 
+
+
+مراحل تطور لغة الفيجوال بيسك (Visual Basic L3۸9039€)(‏ 
+
+
+1 
+2 
+
+3 مصطلحات برمجية أساسیة )٣٥۲٣۶(‏ 
+
+(Types of Variaۆb|les) أنواع المتغيرات‎ 4 
+5 
+
+
+تعريف المتغيرات والثوابت (كC0./s۲3.۸‏ 3۸0 Variable‏ ( 
+
+
+الدرس الثاني 
+كيفية تثبيت برنامج الفيجوال بيسك 
+2 واجهة تشغيل برنامج الفيجوال بيسك 
+
+
+©8888 ©8 
+
+
+3 القوائم الرئيسية في بيئة تطوير الفيجوال بيسك 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+الدرس الأول 
+
+
+1 أدوات التحکم (×80 )٣٥٣۵1‏ 
+
+
+(Properties of Tool 80x) خصائص أدوات التحكم‎ 2 
+
+
+3 واجهة المستخدم الرسومية )۴١۲١١۳١۸(‏ 
+
+
+الدرس الثاني 
+
+
+© ©0080 
+
+
+1 تطبيقات علص كيفية كتابة الأوامر البرمجية ))٥0٤5(‏ 
+لأدوات التحكم وخصائصها 
+
+
+الدرس الأول 
+1 الدالة الشرطية (Conditional Fu^ctİi6۸)‏ 
+
+
+(Select Case) öلJlدلنl‎ 2 
+
+
+الدرس الثاني 
+
+
+(Repetition or loopi.9) öةيراركتلا الدالة‎ 1 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+الدرس الأول 
+1 lلدöJl (Val Functio۸)‏ 
+
+
+(Mod Function) ölلlدلl‎ 2 
+
+
+الدرس الثاني 
+1 المصفوفات (۸۲۲۵۷) 
+
+
+الدرس الأول 
+
+
+1 تطبيقات على أدوات التحكم والدوال في الفيجوال بيسك 
+
+
+الدرس الثاني 
+
+
+1 تطبيقات علص أدوات تحكم مختلفة في الفيجوال بيسك 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+مرحبا بك في عالمر الفيجوال بيسك . سيأخذك هذا الكتاب في 
+رحلة للتعرف على أساسيات البرمجة بلغة الفيجوال بيسك. خطوة بخطوة 
+من لحظة تثبيت البرنامج وتنصيبه على جهازك لأول مرة وصولا إلص تنفيذ 
+مجموعة من التطبيقات المفيدة بيديك مع مجموعة من التحديات المذهلة 
+في نهاية الكتاب لصقل مهارتك والتأكد من إكتسابك للمهارات الأساسية. 
+في هذا الكتاب ستتعلم بالممارسة. فهو ليس للقراءة والمطالعة . 
+
+
+أحضر جهاز الحاسوب الخاص بك استعدادا للرحلة. 
+
+
+فاي البداية سنسترجع معا : ما هي البرمجة ؟ و ما هي الفيجوال بيسك ؟ 
+و ما هي مراحل تطورها ؟ 
+
+
+انطلق ! 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+—ے 
+CE‏ 
+A‏ 
+A‏ 
+A‏ 
+KT‏ 
+LL‏ 
+
+
+Www. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+3 كيفية تثبيت برنامج الفيجوال بيسك 
+
+
+2 واجهة تشغیل برنامج الفيجوال 
+1 القوائم الرئيسية في بيئة تطوير 
+الفيجوال بيسك 
+
+
+الدرس الثاني 
+
+
+5 تعريف المتغيرات والثوابت 
+Variable and Constants)‏ ( 
+4 أنواع المتغيرات 
+(Types of Variables)‏ 
+3 مصطلحات برمجية أساسية 
+
+
+2 ماحل تطور لغة الفيجوال بيسك 
+
+
+(Visual Basic Language) 
+أنواع لغات البرمجة‎ 
+(Programming Language) 
+
+
+الدرس الأول 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+أنواع لغات البرمجة 
+Programming Languages‏ 
+
+
+: (Machine Langu39e) öJlJ| لغة‎ .1 
+
+
+هي اللغة التي يفهمها الحاسب الآلي مباشرة و تتمثل: برموز قد تكون 
+آصفار آو وحدات مثل (0.1) ۸9۵9ا 8٥2۲۷‏ التي تشکل آوامر برمجیة 
+يفهمها الحاسوب وتعتبر من أصعب لغات البرمجة وتستغرق الكثير من الوقت 
+
+
+2. لغة المجمع )39۴اL3۸9 (Assembly or‏ : 
+هي عبارة عن مترجمات للبرامج حيث يكتب البرنامج بلغة برمجة قريبة من 
+الانجليزية وتقوم هذه المجمعات بترجمتها الى لغة الآلة. وتعتبر هذه اللغة 
+
+أبسط و أوضح بكثير من لغة الآلة. لكنها بقيت صعبة قليلا مثل لغة الرموز 
+assembly Language‏ . 
+
+
+3. لعات عالية المستوي (Hioh Level L3¬939۴e)‏ : 
+هي لغة سهلة جدا مقارنة باللغات الأخرى ولغة قريبة من لغة البشر لذلك 
+سميت لغة عالية المستوى وهي من أقوى لغات البرمجة ولا تحتاج إلى 
+كتابة كودات أو أوامر برمجية كثيرة مثل بقية اللغات وعندما يتم برمجتها 
+يجب تحويلها إلى لغة الآلة لكي يفهمها الحاسوب بواسطة مترجم أو محول 
+يسمي »٥۸۷٥۲۲۴۲‏ حيث يحول لغات البرمجة عالية المستوى الى لغة الآلة 
+,)ا ومن أمثلة اللغات العالية المستوى لغة € و++) ولغة الفيجوال بيسك 
+
+. Visual Basic 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+مراحل تطور لعة الفيجوال 
+بيس (Visual 835sİC)‏ 
+
+
+)02 ۲٤u t٣( کلیة دارتماوٹث‎ 
+
+
+3 م 
+
+
+توماس کیرتز جون کیمني 
+
+
+John Kemeny Thomas Kurtz 
+
+
+أصبحت لغة الفيجوال بيسك بسرعة فائقة من 
+أشهر و أسهل لغات البرمجة بل لم تقف عند هذا 
+فحسب فأصبحت كلغة تعليمية تدس في المعاهد 
+و الكليات والجامعات و بدأ انتشارها 
+
+
+آخذت هذه اللغة في التطور الدائم مع المحافظة 
+على سهولة استخدامها و بساطتها و كان الإصدار 
+الأول لهذه اللغة 
+
+ظهور الإصدار الثاني من لغة الفيجوال بيسك 
+
+
+ظهور الإصدار الثالث من لغة الفيجوال بيسك 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+من ذلك الوقت تعاقبت اصدارات كثيرة منها. 
+
+
+وبعد العديد من التطويرات التي تمت علص لغة 
+5 دمر الفيجوال بيسك 
+
+تم إصدار الفيجوال بيسك المرئي والذي يشمل على 
+الفيجوال بيسك دوت نت 62s).‏ )u2ءVi‏ والسي 
+شارب # € والسي بلس بلس ++) و 5۴.٥٤‏ والعدید 
+من لغات التطوير 
+
+0 م تم تطوير الفيجوال البيسك المرئي أكثر فأكثر في هذا 
+
+
+الاصدار 
+
+
+208 م 
+
+
+وصول الفيجوال البيسك المرئي إلى بيئة التطوير 
+4 ر مایکروسوفت فیجوال إستیدیو إکسبریس 50۴٥ء Ni‏ 
+Visual Studio Express‏ . 
+
+
+(Visual 83sİ٥( الفيجوال بيسك‎ 
+
+
+هي أداة تطويرية ولغة من لغات البرمجة عالية المستوى وتعتبر واجهة المستخدم 
+الرسومية التي تستخدم لإنتاج التطبيقات والبرامج المرئثية وتطبيقات ويب. وتحتوي 
+على العديد من الإعدادات والأوامر البرمجية الجاهزة التي تسهل علينا كتابة الشفرة 
+البرمجية أو الأمر البرمجي وتصميم البرامج التي تعمل تحت نظام الويندوز وكذلك 
+البرامج التي تعمل على مواقع ويب. وتساعد هذه اللغة على زيادة الإنتاجية عند 
+تصميم البرامج خاصة البرامج المتعلقة بقواعد البيانات وبرامج الانترنت. والملاحظ 
+أنه عندما تعتاد على استخدام بيئثة التطوير الخاصة بالفيجوال بيسك فانك ستصبح 
+قادرا علی استخدام نفس الأدوات مع السي شارب وكذلك السي بلس بلس 
+وغيرها من أدوات التطوير المتضnمنةö‏ ذف Microsoft Visual Studio‏ . 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+الكود أو الشفرة البرمجية ))٥0٥(‏ : 
+
+
+هو عبارة عن أوامر برمجية تعطی للکمبیوتر علص شکل نص تكتب بواسطة 
+لغة من لغات البرمجة كلغة الفيجوال بيسك والتي يفسرها مترجم يسمىی 
+(e۲اiمصmتc)‏ لیفهمھا الکمبیوتر ولکل فورم أو وحدة نمطیة أو أداة تحکم کود 
+خاص به في الفيجوال بيسك. وقد یکون الکود مقسما إلی کاثنات ء٤٤‏ زط0 
+ودالات .Events ثادھÎ g «Procedures تlclرجإg «Functions عبlgت Î‏ 
+
+
+2 الكاثن (٤٥eز0b)‏ : 
+
+
+قد یکون تعریف لکود أداة تحکم مثل الزر ۸٥ا8‏ ویكون له عدة اجراءات. 
+
+
+: (Procedure) cljجalJl‎ 3 
+
+
+هو عملية أو عمليات ينفذها البرنامج عند تحقق حدث معين كالنقر علص أداة 
+الزر ۲0۸] 1ا6 فاي البرنامج. 
+
+
+4 
+
+هو عبارة عن فعل يقوم به المستخدم للبرنامج المصمم كالنقر علص أداة 
+
+الزر 0۸ Buk‏ و تعيير نص فاي مربع نص ×80 ٣١×٤‏ أو حتى تحريك الماوس أو 
+الغفأرة ويرافقه تنفيذ الإجراء المتعلق به. 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+الثوابت (۸t5ةConst)‏ : 
+
+
+هي عبارة عن مواقع في الذاكرة تخزن فيها بيانات بشكل مؤۋقت ولكن لا 
+يمكن تغيير قيمتها أثناء تنفيذ البرنامج. فمثلا يمكن للبرنامج أن يخزن في 
+الثابت 0٥۸1‏ القيمة 1 لكنه لا يستطيع تغييرها وإن حاول تغييرها فإن المترجم 
+يرسل رسالة خاطئة اثناء تنفيذ البرنامج. 
+
+
+المتغيرات (s5٤)طة))ة۷)‏ : 
+
+
+المتغيرات هي عبارة عن مواقع في الذاكرة تخزن البيانات بشكل مؤقت 
+ويكمن تغيير قيمتها أثناء تنفيذ البرنامج. فمثلا يمكن للبرنامج أن يخزن في 
+المتغير ۷3۲1 القيمة 1 ثم يخزن القيمة 2 والقيمة التي سترجع من المتغير 
+هي آخر قيمة تم تخزینها. 
+
+
+تابع فأنت المبرمج الناجح 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+أن يبدا بحرف هجائي (انجليزري) مثل:. ( ا, ۵ 0٩‏ ... ,۸,8,...) 
+أن لا يحتوى على علامات خاصة مثل: ( ؟!ء:.....) 
+
+أن لا يكون هذا الاسم من الكلمات المحفوظة في مكتبة 
+الفيجوال بيسك مثل ص0 ,۴ا ,٤٤ر8‏ , £۸۵ وغيرها. 
+يمکن للاسم آن يتضمن آرقام و حروف. 
+
+
+www. learn-barmaga. com | 4جaرڊll‎ plî | www. facebook. com/barmej . dz 
+
+
+ق تعريف الثوابت والمتغيرات عند كتابة الكود في الفيجوال بيسك: 
+قاعدة الثابت: 
+كلمة التعریف هي: )٤)٥۸5٤(‏ 
+Const CN as Datatype = Data (Value)‏ 
+(قيمة الثابت) = (اسم الثابت) 5ه (انسم الثابت) + )0۸5٤‏ 
+الاسم الثابت أو القيمة الثابتة : °١۷‏ 
+نوع البيانات : ٤م Data‏ 
+متال: 
+Const C1 as integer = 1‏ 
+
+
+تعريف المتغيرات عند كتابة الكود: 
+المتغیر یکون اسم غير معرف به في قامواس 
+الفيجوال بيسك. 
+كلمة التعريف هي: (0)۸) 
+(قيمة المتغير) = (اسم المتغير) كه (اسم المتغير) + ا5٩0)]‏ 
+القاعدة: 
+Dim Var as DataType = Data‏ 
+اسم المتغير : ۷2۲1 
+متال: 
+Dim Student as string = "Sheikha”‏ 
+إذا كان المتغير من نوع "05٠۲ء"‏ يكون بين علامتي اقتباس 
+
+
+كيف يمكن تخزين البيانات في المتغير؟ 
+القاعدة: 
+
+
+0)2 = ۷2۲1 "المتغير 1 يساوي البيانات المخزنة" 
+متال: 
+×e×)00x1.1eا‏ = 51 " المتغير 51 يخزن البيانات في أداة التحكم 
+التي تدعای مريع نص ×۴×)60] '. 
+أمثلة أخرى على تعريف أنواع المتغيرات: 
+Dim age As Integer = 25‏ 
+Dim abc As Boolean = True‏ 
+Dim Pi As Double = 3.14‏ 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+يتوافق برنامج الفيجوال بيسك ويعمل تحت نظام التشغيل ۷i٥ Ws‏ 
+
+
+متا ¢« .Windows 8. Windows 7. Windows XP. Windows Vista‏ 
+وبالتالاي لتثبيت برنامج الفيجوال بيسك على جهاز الكمبيوتر لا بد من احتواءه 
+علی نظام التشغیل (ئWİi۸00W).‏ 
+
+
+الخطوات المتبعة لتنصيب (تثبيت) البرنامج: 
+
+
+1 من خلال البحث في الانترنت يتم الدخول إلى الموقع الرسمي 
+لتحميل برنامج الفيجوال بيسك 2010 من خلال الرابط التالس: 
+ht(0p://www.microsoft.com/visualstudio/eng/‏ 
+downloads#d-2010-express‏ 
+
+
+تظهر مجموعة من خيارات التنزيل المتعلقة بالبرنامج في الموقع, 
+ويتم اختيار برنامج الفيجوال بيىسك 2010 «Visual Basic Express‏ 
+ثم يتم اختيار إحدی لغات التنزيل مثل: ۸كااوہع. 
+
+
+Ul io OL Exp 
+
+
+Adit lorial tof wit Be irri ê 
+
+
+Visual Studio 2010 Express 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+Yisual Basic 2010 Express 
+
+
+Build custom applications in Yisual Basic, a fast and easy way to 
+create .NET Framework-based Windows applications. Programs 
+veritten In Yisual Basic benefit frorm security and language 
+interoperability. After installation, ¥you can try this product for up to 
+30 days. YOU must register to obtain a free product key for ongoing 
+use after 30 days. 
+
+
+Download language 
+
+
+English > 
+
+
+Download language 
+
+
+English ا‎ 
+
+
+Installation options 
+
+
+lxıuual Ba 7Z7010 Express - English 
+Install nome 
+جک‎ 
+
+
+ثم الضغط علص ۸٥W‏ ))ة٤ءم٣|‏ لتنزيل الملف (.0ع٤سw‏ ۷6 
+م×) الذي يحتوي علص ملف تثبيت البرنامج (م0٥5)‏ وتحدیيد 
+موقع تخزين الملف في جهاز الكمبيوتر وليكن على سطح 
+المكتب من خلال اختيار زر 5376e”)‏ 0غ Save File” or “S3ve”‏ 
+(the File‏ . 
+
+
+You have chosen to open 
+= vb_web.exe 
+whıch iš a: Binary Filê 
+from: http://download.microsoft.com 
+
+
+Would you like to save this file? 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+Do you wank to nın or save this file? 
+
+
+3 1 Name: vb_web,exe 
+
+
+Type: Application, 3.11MB 
+Fram: dowwnload.microsoft.com 
+
+
+û hie fles from the Intemet can be useful, this file type can 
+0 potentially ham your computer, HF you do nat trust the source, do not 
+= firi ûf sawê this software. What's hê ak? 
+
+
+ثم الضغط علص زر ۸٠١‏ لمتابعة وإكمال خطوات تثبيت البرنامج . 
+
+
+ثم يتم فتح الملف لتثبيت برنامج الفيجوال بيسك من خلال الضغط على 
+ملف (مpںtع‌S)‏ لفتح قائمة التثبيت واختيار الزر ٥×٣‏ . 
+
+
+ثم يتم الموافقة علص ۲۴۲٨١١(‏ 5۵٠۸ء‏ ]ا) المتعلقة ببرنامج الفيجوال 
+بيسك من خلال النقر علص الغخيار: have read and accept the‏ | 
+te5‏ ense‌icا.‏ ثم النقر علیہ زر ا×e٥۔.‏ 
+
+
+بعد ذلك يتم اختيار الملف الذي يحتوي على بعض خصائص ومواصفات 
+برنامج الفيجوال بيسك أو اختيار الملف الذي يحتوي على كل الخصائص 
+والمواصفات والمرفقات الأخرى للبرنامج من خلال الضغط على الخيار: 
+Microsoft Silver Light‏ . 
+
+
+جهاز الكمبيوتر مثل الملف ١‏ ثم النقر علص زر ))ة٤ءم|.‏ 
+
+
+الانتظار إلى اكتمال تثبيت جميع الملفات والخيارات المرفقة مع البرنامج 
+ثم النقر علص الزر ٤×٤‏ بعد اكتمال التثبيت (Setup CoMp|e٤e(‏ 
+وبالتالي يصبح برنامج الفيجوال بيسك مثبتا علص جهاز الكمبيوتر ويتم 
+فتحه مباشرة من القائمة .)5٤2٨٤(‏ 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+يتم اختيار الخانة ٤ا۴‏ من شريط المهام الموجود في أعلى البرنامج والنقر 
+علص آول خیار ۸٤W ۶۲٥ز e٥۲‏ وقد یکون هذا الخیار موجود مباشرة عند فتح 
+البرنامج في الجانب الأيسر . 
+
+
+Data Tools Architecture Test Analyze Window Help 
+ShfteN Mb -@ >-j u a SESI OIA AAD 
+
+
+New Team Project... 
+
+New File... Ctrl+N 
+Open Project... Ctrl» Shift+ O 
+Open Web Site... Shift+Alt+O 
+Connect to Team Project... 
+
+
+Open File... Ctrl+O Get Started Guidance and Resources Latest News 
+
+
+Close Welcome Windows Web Cloud Office SharePoint Data 
+
+
+Close Solution 
+
+
+Save Selected tems 
+
+
+What's New in Visual Studio 2010 
+
+
+Save Selected Items As Learn about the new features included in this release. 
+
+
+e یکا‎ Visual Studio 2010 Overview 
+
+
+Export Template ہے‎ What's New in .NET Framework 4 
+Source Control What's New in Visual Basic 
+
+
+2 Customize the Visual Studîo Start Page 
+Page Setup. 
+
+
+Print... Ctrl+pP 
+Recent Files 
+
+Recent Projects and Solutions 
+
+Exit 
+
+
+Extending Visual Studio 
+
+
+Community and Learning Resources 
+
+
+لاختيار نموذج التصميد: 
+يتم اختيار النموذج Windows application >> Windows form applicati0^‏ 
+المختص بتصميم البرامج النصية أو الررسومية. 
+
+
+e roc ت‎ 
+
+
+Recent Templates [ner Framework 4 ” | Sort by: | Default > [Search Installed Templates 
+| Installed Templates 2 
+
+
+4 Visual Basic 
+
+
+„318| Windows Forms Application Visual Basic E IRE 
+
+
+A project for creating an application with a 
+
+Windows Windows user interface 
+
+Web WPF Application Visual Basic 
+
+Office 
+
+Cloud Console Application Visual Basic 
+
+Reporting 
+
+SharePoint Class Library Visual Basic 
+
+Silverlight 
+
+Test WPF Browser Application Visual Basic 
+
+WCF 
+
+Workflow 
+Other Languages 
+Other Project Types 
+Database 
+Modeling Projects 
+Test Projects 
+
+
+Empty Project Visual Basic 
+Windows Service Visual Basic 
+WPF Custom Control Library Visual Basic 
+Online Templates 8 WPF User Control Library Visual Basic 
+
+
+Windows Forms Control Library Visual Basic 
+
+
+www. learn-~barmaga. com تعلم البرمجة‎ www. facebook. com/barme] . dz 
+
+
+Windows Form Applica2i06¬ قjğيبطت عند اختيار‎ 
+
+
+تفتح صفحة تصميم البرنامج وتتضمن واجهة المستخدم الرسومية )۴٥١١(‏ أو 
+الشاشة الرئيسية مع باقي مكونات بيئة تطوير الفيجوال بيسك . 
+
+
+Team Data Format Tools Architecture Test Analyze Window Help 
+-I-G|>* u a SOQ TRARE OO. 
+
+
+ter ~72 x 
+ےھ 3 0 ا ھ إا‎ 
+
+
+gd Solution ‘Form1’ (1 project) 
+4 J Form1 
+
+
+عند الانتهاء من تصميم أي برنامج أو تطبيق 
+
+
+File Edit View Project Build Debug Team Dat يتدر حفظهہ عن طریق الضصغعط علای‎ 
+New S2۷€ ثم الضغط علای‎ ۴İاl€e‎ << Save All 
+
+
+Open 
+
+Add 
+
+Close 
+Î Close Solution 
+la] Save Form1.vb 
+
+
+Export Template... 
+
+
+Source Control 
+
+
+Create directory for solution 
+
+
+Add to source control 
+
+
+C\Users\Sohai\documents\visual studio 2010\Projects 
+
+
+: 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+القوائم الرئيسية في بيئة 
+تطوير برنامج الفيجوال 
+
+
+يستخدم هذا الشريط للقيام بجميع خصائص البرنامج الموضحة به ويكون في 
+
+
+File Edit View Project Build Debug Team Data Format Tools Architecture Test Analyze Window Help 
+: لق‎ aê 2337 ه|هافد # ك ع‎ | = 2|7 - ٠ - 0-1 | ‹ ıu a 332| 4 a ۾‎ A 
+
+
+:Solution Explorer 
+
+
+Solution Explorer 
+Al QE EEA توضح هذه القائمة العناصر و الكائنات‎ 
+gg] Solution 'Form1' (1 project) المستخدمة في المشروع الخاص بك مثل‎ 
+4a | Form1 عدد الفورم التي صممت في المشروع‎ 
+
+وتوجد هذه القائمة في الجانب الايمن من 3A My Project‏ 
+صفحة البرنامج . J Form1.vb‏ 
+
+
+Ol Solution Ex... La REINS 
+
+
+شریط آدوات التحکم (×0 ۵18 ه) : 
+
+
+pb All Windows Forms 
+4 Common Controls 
+
+
+هو الذي يتضمن جميع أدوات التحكم المختلفة 
+التي يتم استخدامها وإدراجها في واجهة المستخدم | FS Checkedlisttor‏ 
+
+
+الررسومية )۴٥۲١۸(‏ من أجل تصميم تطبيق معين Dement‏ 
+وتنفيذ الأوامر البرمجية عليها. 
+
+
+22ın05 2120 Mı |xoq|oo1 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+نافذة الخصائص (۴5 e۲٤‏ مp٥۴r٥۴):‏ 
+
+
+هي قائمة عرض خصائص ومميزات أدوات التحكم والتي_ ل ا 
+تساعد على ضبط خصائص أي أداة تحكم أثناء تصميم إإإ ب 
+البرنامج دون الحاجة إلى كتابة كود أو أمر برمجي. ولعرض 
+
+قائمة الخصائص يتم النقر علص قائثئمة ٤W‏ أ۷ ثم علص 
+
+Properties Wind OW‏ وقد تكون في الجانب الآيمن في 
+
+الأسفل من البرنامج. 
+
+
+هي النافذة أو الواجهة الرئيسية في 
+البرنامج التي يتم تصميم وتنفيذ البرنامج 
+أو التطبيق من خلالها . 
+
+
+زر (09ا0٤0)‏ الموجود في شريط المهام: 
+
+
+يستخدم لمعاينة كيفية سير عمل البرنامج بعد 
+تصميمه وكتابة الأوامر البرمجية فيه ومراجعة ما 
+اذا كانت فيه أخطاء برمجية أم لا ويمكننا الضغط 
+علی ۴5 كکوصلة سریعة ل وu‏ ط6٥0‏ . 
+
+
+Start Debugging ( 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+ملاحظة: 
+
+عند إختفاء أحدى قواثم البرنامج يتم إظهارها من خلال: 
+
+النقر علص قائمة (wعا۷)‏ ثم اختبار القوائم منها وكذلك يمكن إدراج قوائم 
+أخری عن طريق نفس القائمة )view(‏ ثم النقر LeلصJ (other windows)‏ 
+
+
+50 WındowsApplıcatıonl - Mıcrosoft Vısual Studio 
+File Edit View Project Build Debug Team Data Tools Archite 
+: Iê” RA @|# ù al aA| = 2|7 > e >-2 - 
+
+
+Button 
+CheckBox 
+
+E CheckedListBox 
+Bii: DateTimePicker 
+A Label 
+
+A LinkLabel 
+
+E ListBox 
+
+a» ListView 
+
+[#-| MaskedTextBox 
+Ff MonthCalendar 
+3 Notifylcon 
+
+ê NumericUpDown 
+lal PictureBox 
+
+uD ProgressBar 
+
+© RadioButton 
+اج‎ RichTextBox 
+
+[ab| TextBox 
+
+kk. ToolTip 
+
+= TreeView 
+
+Er WebBrowser 
+O Windows Media Player 
+
+
+a Containers 
+
+
+ı2310|dx3 13235 E xoq|001 
+
+
+Pointer 
+FlowLayoutPanel 
+[*] GroupBox 
+
+
+] Panel 
+
+
+#ğ Error List 
+Ready 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+> All Windows Forms 
+
+a Common Controls 
+
+Pointer 
+
+Button 
+
+CheckBox 
+CheckedListBox 
+ComboRox... 
+DateTir] 4% Cut 
+
+
+» 
+
+
+Label 3ا‎ Copy 
+LinkLab( Ëh Paste 
+ListBox | X Delete 
+
+
+ListView Rename Item 
+
+
+Masked | | List View 
+
+
+Monthd Show All 
+Notifylc, 
+
+
+Numerid 
+PictureB 
+أ‎ 
+
+
+Progress 
+
+
+E È > Hl 
+
+
+ı010 
+le 
+
+
+1e0 
+
+
+f 
+
+
+Sort Items Alphabetically 
+Reset Toolbox 
+
+
+A © Ê E ka 
+
+
+RichTexd Move Up 
+TextBox | Move Down 
+
+
+ToolTip 
+
+
+cu? 
+0 
+
+
+TreeView 
+
+
+be WındowsApplicationl - Microsoft Visual Studio 
+File Edit View Project Build Debug Team Data Tools Architecture Test Analyze Window Help 
+eG ARIN BBR = 29-e -<F- | P u a FE (E ® Deug _ (QNNIASAR E AM. 
+
+Solution Explorer 
+
+ھ 8 E‏ | ی | ت 
+
+
+E] WindowsApplication1‏ کس اى 
+CheckBox ُ Bal My Project‏ 
+CheckedListBox E] Form1.vb‏ 
+SRE ١ ilverli System.Activities Components = .‏ 
+WPF Components‏ أ 
+
+
+DateTimePicker 
+
+
+ei Library 
+
+
+ql Solution Explorer [REESE 
+Properties 
+
+
+Form1.vb File Properties 
+
+
+Build Action Compile 
+Copy to Output Do not copy 
+Custom Tool 
+
+Custom Tool Ne 
+
+File Name Forml1.vb 
+
+
+Build Action 
+How the file relates to the build and 
+deployment processes, 
+
+
+3:16PM 
+
+
+1/27/2015 
+
+
+| www. facebook. com/barme] . dz 
+
+
+C:\Program Files (x86)\Microsoft Visual S... 
+
+C:\Program Files (x86)\Common Files\La.. VDMMPLAB 1.0 T... 
+C:\Windows\SysWOW64\qdvd.dll 
+
+C:\Program Files (x86)\Common Files\M... 
+
+C:\Program Files (x86)\Common Files\M... VSTOEE 9.0 Type ... 
+CA\Windows\system32\inetcomm.dll 
+
+C\Windows\system32\wmp.dll Windows Media P... 
+C:\Program Files (x86)\Microsoft Visual S.. VCWiz 12.0 Type L... 
+C:\Program Files (86)\Microsoft Visual S.. VCWiz 10.0 Type L.. 3 
+C:\Program Files (x86)\Common Files\M... 
+
+
+0 
+
+
+| | VCMacroPicker Class 
+
+| VDMDisplay Class 
+VideoRenderCtl Class 
+
+VSTO FormRegionsHostX 
+VSTO WinFormsHost Control 
+Windows Mail Mime Editor 
+Windows Media Player 
+WizCombo Class 
+
+WizCombo Class 
+WMIObjectBroker Class 
+
+
+۹ | 
+
+
+Adobe Acrobat DC Browser Control Implementation 
+Language: Language Neutral 
+
+
+Version: 1.0 
+
+
+LinkLabel 
+ListBox 
+
+ListView 
+MaskedTextBox 
+MonthCalendar 
+Notifylcon 
+NumericUpDown 
+PictureBox 
+ProgressBar 
+RadioButton 
+RichTextBox 
+TextBox 
+ToolTip 
+TreeView 
+WebBrowser 
+
+
+Windows Media Player 
+
+
+n 
+o 
+2 
+2. 
+2 
+4 
+
+
+Pointer 
+FlowLayoutPanel 
+GroupBox 
+
+
+a 
+
+
+O El: fF E 
+
+
+ج 
+
+
+, Error List 
+
+
+www. learn-barmaga. com | ةجaربل‎ 
+
+
+إذا لم تحاول أن تفعل شيا 
+
+
+£ 
+
+
+أبعد مما قد أتقنته .. فأنك لا 
+
+
+تتقدم آبدا. 
+من أقوال القيلسوف 
+(رونالد اسبورت) 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+تطبيقات على كيفية كتابة الأوامر البرمجية 
+))٥0٥5(‏ لأدوات التحكم وخصائثصها 
+
+
+الدرس الثاني 
+
+
+3 واجهة المستخدم الرسومية 
+(Form)‏ 
+
+
+2 ضخصائص أدوات التحکم 
+(Properties of ToolBOX)‏ 
+
+
+1 أدوات التحكم المستخدمة في 
+برنامج الفیجوال بيسك )۲٥۵180×(‏ 
+
+
+الدرس الأول 
+
+
+Www. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+أدوات التحكم في 
+برنامج الفيجوال بيسك 
+(Tool Box)‏ 
+
+
+تتكون قائمة الأدوات (×80 )٥٥۵1‏ في 
+برنامج الفيجوال بيسك من 47 أداة 
+تحکم ومنها: 
+
+
+TextBox 
+3 MainMenu :)۴٥١۳( الشاشة المرثية أو النافذة‎ 
+— عبارة عن إطار أو نافذة أو صفحة تشكل واجهة أي‎ 
+برنامج وتحتوي بداخلها على أدوات التحكم الآخرى‎ 
+PictureBox مثل الزرء مربع النص. صندوق الاختيار وغيرها.‎ 
+Panel 
+DataGrid ٍ حا اا‎ 2 
+ا‎ [ :(Button) اداة الزر‎ 
+] CheckedListBox هي من أهم آأدوات التحكم الاساسية في آي برنامج‎ 
+Z3 ComboBox وعند النقر عليه» يقوم بتنفيذ إجراء أو عملية أو حدث‎ 
+
+
+3a List¥iew م‎ 
+
+> Treeview 
+
+Jj TabControl 
+
+DateTimePicker :)١۴×٤ 60×( مربع النص‎ 3 
+
+هو أداة مخصصة لكتابة وإدخال أو إخراج النصوص ا a‏ 
+في البرنامج ويستخدمه المستخدم لكتابة الحروف scr oNBar‏ 
+أو الكلمات والجمل أو الأرقام. ويمكن إعطاءه أمر Timer‏ 
+
++|+> splitter aT 8 
+
+[ 3# DomainUpDown 0 ر ااي ص ا9‎ e 
+Numeric IpDovyn 
+
+
+لد 3[ 
+j TreckBar obe) deuil êl] ©‏ 
+ا م لإظهار وكتابة ال ص | ال ذج أو ma ProgressBar‏ 
+
+
+B= RichTextBox 
+tê Imagelist لإظهار نتيجة.‎ 
+Fî| HelpProvider 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+1 خانة الاختیار ]٤٥۸(‏ ا :)۸30i08‏ هو عنصر تحکمر يسمح للمستخددم 
+باختيار خيار واحد فقط من مجموعة معرفة مسبقا من الخيارات وقد تكون 
+لہ قیمتان ue‏ أو .۴alse‏ 
+
+
+8 صندوق أو خانة الاختیار (×80 :)C۸e ٤k‏ 
+
+هو عنصر تحکم يسمح للمستخدم باختیار آكثر من خيار في نفس الوقت 
+من مجموعة معرفة مسبقا من الخیارات والتي قد تکون لها قیمتان ٣١e‏ 
+False gİ‏ . 
+
+
+9 قائمتي السرد أو التحرıر :(Combo Box & List 80x)‏ 
+o 9‏ »مان لإنشاء قواثدر تحتوي علص قیدر أو معلومات ندر يذدر الاختيار 
+
+
+منهما. 
+
+
+10 صندوق الصورة (×860 re‏ ںPict):‏ 
+يستخدم لإظهار صورة والتحكم في حجمها أو إظهار حجمها الأصلص. 
+
+
+11 الصورة :)١!٣29۴(‏ 
+تستخدم لإظهار صورة ولها خاصیتین: تحدد ما اذا کان يجب تكبير أو تصغير 
+الصورة / أو تستخدم لتحديد الصورة. 
+
+
+12 الإطار أو صندوق المجموعة (×80 مupہ٣6):‏ 
+هو الذي يحيط أو يتضمن عناصر أخرى من أدوات التحكم وقد يفصل بين 
+مجموعة وآخرى من نوعية البيانات الموجودة في الواجهة أو الشاشة. 
+
+
+13 المۋقت (۲ :)١۲] "٤‏ 
+هو الذي يقوم بتنفيذ الإجراء أو الحدث المتعلق به كل مدة محددة تحدد 
+بثانية وهي أداة تستخدم للوقت والتاريخ أيضضا. 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+خصائص آدوات التحكم 
+(Properties)‏ 
+
+
+لكل أداة تحكم في برنامج الفيجوال بيسك 
+خصائص معينة مثل تعيير اللون والحجم 
+والخط والخلفية وغيرها من الخصائص 
+التي يمكن التحكم فيها من خلال قائمة 
+الخصائص أو من خلال كتابتها كأوامر برمجية 
+في صفحات الكودات ومن هذه الخصائص 
+)Properties)‏ ھa:‏ 
+
+
+الاسم )١2۳١(‏ : هي خاصية أساسية لآأي أداة 
+تحكم ويعتمد عليها في تحديد إجراءات متعلقة 
+بها أثناء كتابة الأوامر البرمجية. 
+
+
+النص )٥۴×٤(‏ : تحدد أو تضبط تسمية عنصر التحكم 
+التي ستظهر في فورم أو شاشة البرنامج. 
+
+الخط )۴٥۸۲(‏ : خاصية تستخدم لتغيير نوع خط أي 
+أداة تحكم تستخدم في البرنامج. 
+
+لون الخلفية (١٥اه٥) ٤)‏ 8) : تحدد أو توضح لون 
+خلفية أداة التحكم. 
+
+صورة الخلفية 2٤) 9۲٥0۸۵0 |۳٣29۴€(‏ 86) : تستخدم 
+هذه الخاصية لتغيير الخلفية كصورة لآي أداة تحكم 
+فاي البرنامج. 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+Bac) round ا!mage leyout‏ : تستخدم لتغيير حجم الخلفية من خلال 
+الخيارات الموجودة ومنها 2000۳0 )۴۸]٤۴۲١‏ .]١آ‏ وغيرها. 
+
+
+رمز )|٩٥۸(‏ : هذه الخاصية تستخدم كرمز لآأي شاشة أو واجهة أو برنامج أو 
+أيقونة تشير إلى آمر ما. 
+
+
+E0‏ : خاصية تستخدم فيما إذا كانت أداة التحكم قابلة للاستخدام أو 
+
+
+لا من قبل المستخدم. على سبيل المثال: تلاحظ في إحدى البرامج مثلا 
+علص أداة زر معين لون رمادي مهما ضغطت عليه لا يمكنك استخدامه 
+وذلك بسبب وجود هذه الخاصية التي تحدد قيمتان: عندما تكون الأداة 
+مفعلة أو قابلة للاستخدام تأخذ القيمة ع٠١۲۲‏ وعندما تكون الأداة غير 
+مفعلة تأخذ القيمة ٥5ه۴‏ . 
+
+
+خاصية )10ا۷ : تحدد ما إذا كانت أداة التحكم مرئية أم لا. وهذا يعني 
+هل ستظهر الأداة للمستخدم في البرنامج آم لا تظهر وتأخذ هذه الخاصية 
+قيمتان اما مرئية ۲١٥۴‏ أو غير مرئثية ۴۵5٥‏ . 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+ما هي واجهة المستخدم 
+الررسومية )۴٥۲٣۳۸(‏ ؟ 
+
+
+هي شاشة التصميم أو الشاشة المرئية التي تعتبر النافذة أو 
+الواجهة الرئيسية في برنامج الفيجوال بيسك والتي يتم تصميد 
+وتنفيذ البرامج أو التطبيقات من خلالها وتحتوي بداخلها على 
+أدوات التحكم الآأخرى في البرنامج مثل الزر (0۸٤٤ا8).‏ مربع 
+النص .)1٥۴×80×(‏ صندوق الاختيار .))١٥١٤۸80×(‏ أدات التسمية 
+(1٤٥ا)‏ وغیرها. 
+
+
+من الخصائص التي يمكن أن يتم التحكم فيها وتغييرها في 
+واجهة المستخدم الريسومية: 
+
+
+أ الاسم ( )١۳٠‏ : هي خاصية أساسية لأي أداة تدكم لتغيير اسمها 
+الأصلي إلى اسم مختصر والذي يعتمد عليه عند مناداة الأداة وتنفيذ أمر 
+برمجي عليها في صفحة الكود من أجل تحديد إجراءات متعلقة بها. 
+
+
+2 Er TT EET 
+LI و‎ a = ٤ 
+ق‎ 
+٠ 
+
+
+Forml 
+
+
+|> (ApplicationSettin: 
+> (DataBindings] 
+
+
+name) 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+2 النص )٠۴×(‏ : هذه الخاصية تحدد أو تضبط تسمية آي عنصر مثل الاسم 
+الظاهر أعلی شاشة البرنامج .)۴١١۸١(‏ 
+
+
+F1 System Windows. Forms. Form = 
+
+
+| O Î 
+
+e EST EINE 
+SizeEGripStyle Auto ت‎ 
+StartFPostion Windows Default 
+
+
+3 لون الخلفية )82٥) )٥1٥٨١(‏ : تستخدم هذه الخاصية لتغيير لون خلفية 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+Back Ground Image Layout & Back 6/00۸0) صورة الخلفية‎ 4 
+
+
+٥)ا)‏ : تغيير خلفية الشاشة (كصورة) بالإضافة إلى تغيير وضعية الصورة 
+Title, Stretch, Zoom, Center) Jie‏ (. 
+
+
+5 الرمز )|٥١٥۸(‏ : تستخدم هذه الخاصية 
+لتحديد رمز أو شعار معين لشاشة التصميم 
+يحدده المستخدم. 
+
+
+أداة التسمية (1٤260ا)‏ : هي احدی أدوات التحكم التي تستخدم لإظهار 
+تسمية عنصر معين أو كلمة أو لإظهار نتيجة. ويتم إدراجها في شاشة 
+التصميم كما هو موضح بالشکل أدناه : 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+۳ 
+ك‎ = 
+i 
+۶ ا‎ 
+i 1 
+i 
+
+
+Hello Visual Basic 
+
+
+ويمكن تغيير بعض خصائص هذه الأداة من خلال قائمة 
+الخصائص في البرنامج: 
+
+
+الخط )۴٥۸۲(‏ : تستخدم هذہ 
+الخاصية في تغيير حجم وشكل 
+الخط أو النص المكتوب داخل 
+أداة التسمية 1٤6ة2ا.‏ 
+
+
+لون lلخځط (Force Color)‏ 
+تستخدم لتفيير لون الخط. 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+شكل الاطار (عار]S‏ 80۲0۴۲) : تستخدم هذه الخاصية لتغيير شكل الإطار 
+المحيط بأداة التسمية ويمكن أن يكون بعدة أشكال مثل (307 ۴×٥0‏ 
+.(Fixed Single. None‏ 
+
+
+الصورة ووضعیتها (۸19۸ )|١29۴ & ۱٣۸۵9۴‏ : تستخدم هذه الخاصية من 
+أجل اضافة صورة داخل أداة التسمية بالإضافة إلى تغيير وضعية الصورة 
+داخل هذه الأداة أو تغيير اتجاهها. 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+موقع الأداة (0cati00ا)‏ : خاصية موقع الأداة التي تحدد بعد الأداة عن 
+يسار أو يمين أو أعلى إطار الفورم أو الشاشة التي تحتويها. 
+
+
+الزر (0۸٤۲ا8)‏ : هو من أهم أدوات التحكم الأساسية في أي برنامجء 
+وأكثر أداة يعتمد عليها في الانتقال إلى صفحة الكودات لكتابة الأوامر 
+البرمجية فيه وبالتالي عند النقر عليه يقوم بتنفيذ إجراء أو عملية معينة 
+أثناء تشغيل البرنامج أو التطبيق. ويمكن تغيير خصائص أداة الزر من خلال 
+قاثئمة الخصائص في البرنامج. ومن الامثلة على هذه الخصائص: 
+
+
+أشكال الحدود (عار]S؟‏ ۴1۵۲) : تستخدم هذه الخاصية لتغيير شكل واطار 
+أو حدود أداة الزر وتشمل عدة أنواع في قائمة الخصائص مثل (۲ه)۴ 
+.(Popup. Standard. System‏ 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+بلىة الاستخدام (ل : هي خاصية تستخدم فيما إذا كانت آداة التحكم 
+قابلة للاستخدام کل ال دو علی سبیل المثال: تلاحظط في 
+إحدی البرامج مثلا علص أداة زر معین لون رمادي مهما نقرت عليه لا يمكنك 
+استخدامه وذلك بسبب وجود هذه الخاصية التي تحدد قيمتان: عندما تكون 
+الأداة مفعلة أو قابلة للاستخدام تأخذ القيمة ٥٠ا١۲‏ وعندما تكون الأداة غير 
+
+
+الخاصية المرثية (٥عاi6ئا۷)‏ : تحدد هذه الخاصية ما اذا كانت أداة التحكم 
+مرثية أم لا. وهذا يعني هل ستظهر الأداة للمستخدم في البرنامج أم لن 
+تظهر وتأخذ هذه الخاصية قيمتان إما مرثية ۲۲٥‏ أو غير مرئية ۴۵۴ . ويمكکن 
+استخدام هذه الخاصية عن طريق قائمة الخصائص في البرنامج أو كتابتها كأمر 
+برمجي. مثال ذلك: إضافة صندوق الصورة ×80 ]ا۴ إلی الشاشة مع 
+وضع صورة وتحديد خاصية المرئي )10ء۷ وغير المرئي )0ء۷ )ه0١‏ للصورة: 
+
+
+all VisibleApp ےت‎ a VisibleApp 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+كيفية كتابة الأوامر البرمجية 
+(0065)) لأدوات التحكم 
+
+
+إعطاء أمر برمجي لأداة الزر ]0١‏ ا8 عند النقر عليه بإظهار الجملة التالية في 
+مريع النص ":( TextBox 1 . Text = “Hi Visual 63asiCc‏ 
+
+
+لكتابة الكود التالي يتم الانتقال إلى صفحة 
+الكود في البرنامج من خلال النقر المزدوج 
+علص ادات الزر (UK]0۸م8)‏ : 
+
+
+Text Box 1.Text = “ Hi Visual Basic (: ” 
+
+
+برنامج ترحيب : يستخدم هذا التطبيق 
+كواجهة ترحيب لبعض البرامج الصغيرة 
+حيث إنه عند تنفيذ وتشغيل البرنامج والنقر 
+علص زر ۷٤۰0٥۳٨١۴‏ يظهر النص الترحيبي 
+داخل مربع النص ۴×٤ 6٥×‏ بینما یستخدہ 
+الزر ۴۲١9۲۵۳١٩۸۴٩۲‏ لإظهار اسم مبرمج هذا 
+التطبيق و الزر )× للخروج من البرنامج. 
+
+
+www. learn-barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+يتم كتابة الكود التالي عند النقر المزدوج علص كل من الأزرار ۴۲09۲2١٣١۴۲۰‏ 
+Welcome. Exit‏ : 
+
+
+Programmer Button : 
+
+
+Private Sub Button1_ Click ( By Val sender As System. Object, By 
+Val e As System. EventArgs ) Handles Button 1 .Click 
+
+Text Box 1. Text = "Done By : Sheikha Al Mandhari “ 
+
+End Sub 
+
+
+Welcome Button : 
+
+
+Private Sub Button2_Click ( By Val sender As System. Object, By 
+Val e As System. EventArgs) Handles Button 2 .Click 
+
+
+Text Box1. Text = " Welcome to Visual Basic (: ” 
+End Sub 
+
+
+Exit Button : 
+
+Private Sub Button3_Click ( By Val sender As System. ODbD- 
+ject, By Val e As System .EventArgs) Handles Button 3 .Click 
+End sub 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+لتفعيل خاصية ٥101ء۷‏ من خلال كتابتها كأمر برمجي في هذا التطبيق يتم 
+إضافة صندوق الصورة ×80 ]ء۴ إلى الشاشة مع وضع صورة وتحديد 
+خاصية المرثي )0ء۷ وغير المرئثي )0ء۷ ١0]‏ للصورة : 
+
+
+af VisibleApp a VizibleApp 
+
+
+يتر كتابة الكود التالي عند النقر المزدوج علص کل من أداتي الزر Visible‏ 
+Not Visible g9‏ : 
+
+
+غير مراي 
+(Not Visible) (visible)‏ 
+
+
+Button2_ Click "Not Visib” Button1_Click "Visible” 
+PictureBox1.Visible = False PictureBox1.Visible = True 
+
+
+www. learn-barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+a EnabledApplication | ص‎ | la [1 کت‎ a! EnabledApplication 
+
+
+لتنفيذ خاصية ۵ء61٥٠‏ لأداة الزر )0 : يتم كتابة الكود التالي عند النقر 
+المزدوج عليه : 
+
+
+Button 1_Click 
+
+
+”أداة الزر غير قابلة للاستخدام“ Button1.Enabled = False‏ 
+
+
+Button 1_Click 
+
+
+”أداة الزر قابلة للاستخدام“ Button1.Enabled = True‏ 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+الأوامر البرمجية المتحكمة في التنقل بين أدوات التحكم باستخدام مفاتيح لوح 
+المفاتيح (80300 (ey‏ في الكمبيوتر gوaھa: Up Key, Down Key, left Key,)‏ 
+(Right Key‏ 
+
+
+Private Sub _KeyDown (ByVal sender As System.Object, ByVal e As 
+System.Windows.Forms.KeyEventAcgs) Handles Button1.KeyDown, 
+Button2.KeyDown, TextBox1.KeyDown, MyBase.KeyDown 
+
+If e.KeyValue = Keys.Down Then 
+
+
+TextBox1.Text = "Down Key pressed” 
+End IF 
+
+
+If e.KeyValue = Keys.Left Then 
+Label1.Text = "Left Key pressed” 
+
+
+End IF 
+End Sub 
+
+
+Private Sub KeyUp (ByVal sender As System.Object, ByVal e As Sys- 
+tem.Windows.Forms.KeyEventAcogs) Handles Button1.KeyUp, But- 
+ton2.KeyUp, TextBox1.KeyUp, MyBase.KeyUp 
+
+If e.KeyValue = Keys.Up Then 
+
+
+TextBox1.Text = "Up Key pressed” 
+End IF 
+
+
+If e.KeyValue = Keys.Right Then 
+Label2.Text = "Right Key pressed” 
+
+
+End IF 
+End Sub 
+
+
+www. learn-barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+af Formi1 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+af Form1l 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+لقد خلقنا لنماریںسن الاصرار 
+هكذا نستطيع ان نعرف من 
+
+
+توبایس وولف 
+کاتب آمریکي 
+
+
+Www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+الدالة التكرارية 
+(Repetition or Looping) 1‏ 
+
+
+الدرس الثاني 
+
+
+2 الدالة 
+(Select Case)‏ 
+
+
+1 الدالة الشرطية 
+(Conditional Function)‏ 
+
+
+الدرس الأول 
+
+
+www. learn-barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+الدوال أو التوابع (۴Functi٥۸5(‏ 
+فاي برنامج الفيجوال بيسك 
+
+
+: (Functİ0۸) öلl|دلاl‎ 
+
+
+هي عبارة عن أسماء محجوزة (ئلW0۲س‏ ۲۷۴۵عء٠))‏ . ومعرفة من قبل 
+برنامج الفيجوال بيسك لتقوم بتنفيذ إجراء معين أو مجموعة من الجمل 
+البرمجية أو القواعد البرمجية التي تقوم بعمل برمجي معين وله معنى 
+عند كتابة الكود الخاص بها. 
+
+
+ومن أنواعها : 
+الدالة الشرطية (Conditional Functi0۸)‏ : 
+
+
+هي عبارة عن جملة تحکم ٤٥۸٤۲٥1 S]2۴٨١ ٤۸۲‏ برمجية لا يمكن تنفيذها 
+ألا عند تحقق شرط معين أو على حسب التحقق من صحة الشرط المحدد. 
+وتشمل هذه الدالة عدة أنواع مٿل IF-End IF. IF-Else-End 1F. |1۴-Else|۴-)‏ 
+.(End If. Select Case‏ 
+
+
+الصيغة العامة أو القاعدة المتبعة للدالة الشرطية : 
+
+
+|F co ۸it (الشرط الواجب تحققہ)‎ the 
+SŠtةا‎ "٠۸٤ (التعليمات أو الإجراءات التي تنفذ في حالة تحقق الشرط)‎ 
+
+
+(نهاية تنفیذ الاجراء) ۱۴ ۴۸۵ 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+Condition 
+ا - طط‎ 
+
+
+الجمل التي تثي جمùذة (Statement) If‏ 
+End If‏ 
+تهاية الإجراء 
+
+
+تنفيذ الدالة الشرطية 5)۴١ ٤۸۴(‏ ۱۴) من خلال الأوامر 
+البرمجية : 
+
+
+تتضمن التطبيق التالي خانتي اختيار بداخل صندوق المجموعة -م ل6۲0 
+×80 والذي يحدد الجنس ۸0۴۲ء6 وله خيارين إما خانة الاختيار 21۴“ أو 
+خانة الاختيار ۴۴٣١1١۴‏ وعند تنفيذ الدالة الشرطية S٥٤۴٣٤۸۴‏ ۴| لكلل 
+الخيارين وتشغيل التطبيق يتم النقر علص إحدى الخيارين ثم النقر علص 
+الزر )0 لتنفيذ الإجراء وهو إظهار رسالة "٠529٥80۸‏ تأكيد على 
+تحقق الشرط عند النقر على إحدى الخيارين ويستخدم الزر ٤أ×&‏ للخروج 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+I'm female :) 
+
+
+يتم كتابة الكود التالي عند النقر المزدوج علص أداة الزر )0: 
+
+
+If RadioButton1.Checked = True Then 
+MessageBox.Show("I'm male:)”) 
+
+End If 
+
+IF RadioButton2.Checked = True Then 
+MessageBox.Show("I'm female:)”) 
+End If 
+
+
+وعند النقر علص الزر ٤أ×&‏ يتم كتابة الكود التالي لإغلاق البرنامج أو 
+التطبيق: ٤۸۵‏ 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+النوع الثاني من أنواع الدالة الشرطية ۸٤‏ "۴ة ۴| وهو 
+I|f-Else-End IF‏ : 
+
+
+الصيغة العامة له كالآتي: 
+
+
+IF (condition) The^ ”الشرط الواجب تحققہ“‎ 
+
+”في حالة تحقق الشرط يتم تنفيذ هذا الإجراء“ ۸۲1عeصeعStat‏ 
+”تستخدم للفصل بین إجراءین أو أمرين برمجیين“ ٥5ا٤‏ 
+
+”في حالة عدم تحقق الشرط يتم تنفيذ الإجراء الثاني“ ۸۲2ع S٤٤۴"‏ 
+”نهایة تنفیذ الاجراء“ ۱۴ ۴۸۵ 
+
+
+يستخدم هذا النوع من الدالة الشرطية 0۸ c٤i‏ ^ ں۴ Coni ti0 N21‏ في حالة 
+تحقق شرط معين وإن لم يتحقق ذلك الشرط فإن البرنامج يقوم بتنفيذ 
+اجراء أو بیان 5)٥٥ ٣۸ ٤۸٤‏ آخر. 
+
+
+Condition(s) 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+برمجة صفحة رمز المستخدم (۴29€ ہ)أوہا) : 
+
+
+تحليل الشاشة: تتكون من متغيرين 
+اسم المستخدم ۸2۸0٨۸٥٤‏ ۲٥لا‏ و کلمة 
+المرور /الرقم السري ٠255W0۲۵0‏ وعند 
+تنفيذ وتشغيل البرنامج أو الصفحة يتم 
+إدخال البيانات المحددة في صفحة 
+الكود لكل من المتغيرين بطريقة 
+صحيحة ويقوم البرنامج بإرسال رسالة got pogrom‏ 
+ترحيب ثم الانتقال إلى الصفحة الثانية 
+نن البرنامج وهي -ھc))اممA‏ ×60 List‏ 
+0ا) وفي حالة إدخال البيانات بشكل 
+خاطص يقوم البرنامج بإرسال رسالة 
+تنبيه بادخال اسم المستخدم أو كلمة 
+المرور خطاً. 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+يتم كتابة الكود التالاي 
+عند النقر المزدوج على 
+أداة الرj Exit g Lo9i0‏ : 
+
+
+Login Button : 
+
+Private Sub Button1_Click (ByVal sender As System.Object, ByVal 
+e As System.EventArgs) Handles Button1.Click 
+
+Oİm a As S)٣)۸9 ”تعریف المتعیر“‎ 
+
+Dim b As Integer 
+
+"بیانات الإدخال في کل متغیر" “۸۵ )أما؟“ = a‏ 
+
+0= 5 
+
+"كتابة الدالة الشرطية ٠٨١٤۸۲٤(‏ 5)3۴ ۴|) للمتغيرين دة و ظط للتحقق من صحة كلل 
+If TextBox1.Text = a And TextBox2.Text = b Then‏ 
+MessageBox.Show("Welcome to Application One”)‏ 
+”تنفيذ الإجراء في حالة تحقق الشرطين“ 0W)‏ Sh؟.Applicatio0۸1‏ 
+
+Else 
+
+"تنفيذ الإجراء في حالة عدم تحقق صحة إحدى أو كلا الشرطين" 
+MessageBox.Show("Wrong Username and Password!”)‏ 
+
+End |F 
+
+End Sub 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+Exit Button : 
+
+Private Sub Button2_Click(ByVal sender As System.Object, ByVal 
+e As System.EventArgs) Handles Button2.Click 
+
+”کود إغلاق البرنامج“ ٤۸۵‏ 
+
+End Sub 
+
+
+قم بتنفيذ أمر برمجي في حالة إدخال اسم المستخدم ۲۸۵۳۴٥ءل‏ أو كلمة 
+المرور ۴55۷0۲0 خطأً ثلاث مرات .يطلب البرنامج إعادة كتابة اسم مستخدم 
+أو كلمة مرور جديدة من خلال إظهار رسالة تنبيه ثم يتم الانتقال إلى شاشة 
+آخرى. بحيث تظهر بعد شاشة الدخول للبرنامج أو التطبيق . 
+
+
+النوع الثالث: الدالة الشرطية ۴.٤۸۲‏ (ةSt‏ ۴اعءاع: 
+
+
+(se۱۶ا€)‏ هو نوع آخر من أنواع الدالة الشرطيةö Conditional Functi0¬‏ 
+
+وتستخدم لتنفيذ أمر برمجي في حالة التحقق من عدة شروط فإن لم يتحقق 
+
+الشرط الأول يتم اختبار الثاني وإن لم يتحقق الشرط الثاني يتم اختبار الشرط 
+
+الثالث وهكذا ... حتى يتحقق الشرط وإن لم يتحقق أي من الشروط فإن 
+
+البرنامج يقوم بتنفيذ الإجراء أو العملية في ۲٠۸ء١٨‏ ة5 الواقع بعد ٥ءاع.‏ 
+القاعدة أو الصيغة العامة المتبعة : 
+
+If (condition) Then 
+
+Statement 1 
+
+Else |F (condition) Then 
+
+Statement 2 
+
+Else If (condition) Then 
+
+Statement 3 
+
+
+Else 
+Statement 
+End IF 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+> Condition(s) 
+
+
+Condition(s) 
+
+
+Condition(s)‏ ا 
+
+
+مثال تطبیقي علی (۱۴عءاع) : 
+
+
+برنامج يقوم بإظهار رسالة 
+تحتوي علص معدل الطالب 
+مربع النص N2)‏ ۸ eلStu‏ حیث 
+يشترط لكل نتيجة معدل معين. 
+فمثلا : اذا كانت نتيجة الطالب 
+ما بین 100و909 فانه سیحصل 
+على المعدل أ أو ۸ 6)0۴ وإذا 
+كانت نتيجحة الطالب ما بين 90 
+و فإنه سيحصل على المعدل 
+ب أو 8 620e‏ وھكذا ...وھذا ¦ 
+
+يعني للحصول على معدل 
+
+معین لابد من تحقق صحة شرط 
+
+النتيجة المدخلة في البرنامج . 
+
+
+The grade is A 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+يتم كتابة الكود التالي عند النقر المزدوج على أداتي الزر ۴İ۸۵0‏ 
+:Exit g Grade‏ 
+
+
+Find Grade Button : 
+
+
+Private Sub Button1_Click(ByVal sender As System.Object, BYy- 
+Val e As System.EventArgs) Handles Button1.Click 
+
+Dim StudentName As String 
+
+Dim StudentMark As Integer 
+
+StudentName = TextBox1.Text 
+
+StudentMark = Val(TextBox2.Text) 
+
+
+IF StudentMark >= 9O0 Then 
+MessageBox.Show("The grade is A”) 
+Else If StudentMark >= 80 Then 
+MessageBox.Show("The grade is B”) 
+Else If StudentMark >= 60 Then 
+MessageBox.Show("The grade is C”) 
+Else If StudentMark >= 5O0 Then 
+MessageBox.Show("The grade is D”) 
+Else 
+
+MessageBox.Show("The grade is F”) 
+End |F 
+
+End Sub 
+
+
+Exit Button : 
+
+
+Private Sub Button2_Click(ByVal sender As System.Object, BY- 
+Val e As System.EventArgs) Handles Button2.Click 
+
+End 
+
+End Sub 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+(Select Case) öلlدلناl‎ 
+
+
+تعني هذه الدالة "اختر الحالة" وتستخدم عندما يكون للمتغير عدة 
+حالات أو قيم أو احتمالات. مثلا يقوم المستخدم بادخال رقم أصغر من 
+5. فيقوم البرنامج بطباعة رسالة بحسب الرقم المدخل عوضا عن تكرار 
+استخدام الدالة ۴| و ۴١٥5اع.‏ 
+
+
+القاعدة المتبعة : 
+
+
+”المتغير الذي يتم Select Case expressio^ “lal‏ 
+”قيمة المتغير في الحالة الأولي٠“‏ 1ع اة عءة) 
+
+Statements (5S) 
+
+Case value2 
+
+Statements (5) 
+
+Case value3 
+
+Statements (5S) 
+
+Case Else 
+
+Statements (5) 
+
+End Select 
+
+
+مثال تطبیقي على (35€) ا٤اعS)‏ : 
+
+
+برنامج معرفة مستوی الطالب 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+تحليل التطبيق: برنامج يقوم بإظهار رسالة تحتوي على مستوى الطالب 
+على حسب النتيجة المدخلة في مربع النص ٤)ااوعR‏ حيث يشترط لكل 
+نتيجة مستوى أو حالة معينة. فمتلا: في الحالة الأولى إذا كانت نتيجة 
+الطالب آكبر من أو يساوي 90 فإنه سيحصل على المستوی ۴۸۴۲٥اce×€,‏ 
+وفي الحالة الثانية إذا كانت نتيجة الطالب أكبر من أو يساوي 80 فإنه 
+سيحصل على المستوى 0000 ۷ر۲٥۷.‏ وهكذا ...وهذا يعني للحصول علی 
+مستوى معين توجد أكثر من حالة ونتيجة ولا بد من تحقق صحة شرط 
+النتيجة المدخلة فاي البرنامج. 
+
+
+يتم كتابة الكود التالي عند النقر المزدوج على أداتي الزر ۵٠ا٣‏ 
+:Exit g Grade‏ 
+
+
+Private Sub Button1_Click(ByVal sender As System.Object, ByVal 
+e As System.EventArgs) Handles Button1.Click 
+
+Dim SN As String 
+
+Dim SM As Integer 
+
+SN = TextBox1.Text 
+
+SM = Val (TextBox2.Text) 
+
+Select Case SM 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+Case |s >= 90 
+MessageBox.Show("Excellent”) 
+
+
+Case |s >= 80 
+MessageBox.Show("Very Good”) 
+
+
+Case |s >= 70 
+MessageBox.Show("CGood”) 
+
+
+Case |s >= 60 
+MessageBox.Show("Acceptable”) 
+
+
+Case Else 
+MessageBox.Show("failed”) 
+
+
+End Select 
+End Sub 
+
+
+Private Sub Button2_ Click(ByVal sender As System.Object, ByVal 
+e As System.EventArgs) Handles Button2.Click 
+
+
+End 
+End Sub 
+
+
+ملاحظة: 
+طريقة آخرى لتفعيل الدالة (ع5ة) ٤ء٥ا٥5)‏ هي إضافة 
+)٥(‏ بین قیمتین. مثال: ( 5 ۲٥‏ 0 ۵€)) 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+Repet(٤))0۸( الدالة التكرارية‎ 
+(or Looping Function 
+
+
+الدالة التكرارية (1۸9م006ا) هي عملية التكرار والاستمرار في تنفيذ 
+مجموعة من الجمل البرمجية طالما بقي الشرط محققا أو حتى يتحقق 
+الشرط أو لعدد يحدده المستخدم من المرات. ومن أنواعھا : While-€^d‏ 
+While. Do-Loop. For‏ . 
+
+
+: While-End While :JgİJI عgil‎ 
+
+
+تستخدم هذه الدالة للاستمرار في تنفيذ كود معين (أمر برمجي) أو إعادة 
+تنفيذه خلال حلقة تكرارية طالما بقي الشرط المتعلق به محققا أو حتى يتحقق 
+الشرط وفي حالة عدم تحقق الشرط يخرج من الحلقة التكرارية. 
+
+
+القاعدة المتبعة: 
+”شرط تكرار الحلقة ” while (Conditio۸)‏ 
+
+"التعليمات أو الإجراءات التي تنفذ بعد تحقق الشرط“ رة 1٤۸ع"عاةSt‏ 
+Statement2‏ 
+
+Statement(s) 
+
+End While "رlركتJl‎ cli" 
+
+
+: (While Fu. ctİi6۸)( مثال تطبيقي علص‎ 
+
+
+تنفيذ برنامج يقوم بإظهار رسالة خمس مرات للمستخدم ویکتب فیها ترتیب 
+التكرار. وشرط تكرار هذه الحلقة أن تكون قيمة ال ۲٤٠٥ء‏ أصغر من 6 وعندما 
+تصبح قيمته 6 سيخرج البرنامج من الحلقة ويتوقف عن التكرار. وعند تنفيذ الحلقة 
+في كل مرة يتم طباعة رسالة تحتوي علص قيمة ال .۰00۸٤٤۲‏ 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+يتم كتابة الكود التالي عند النقر المزدوج على أداة الزر 6۸٤۴۴‏ : 
+
+
+Private Sub Button1_Click(ByVal sender As System.Object, ByVal 
+e As System.EventArgs) Handles Button1.Click 
+
+Dim counter As Integer 
+
+counter = TextBox1.Text 
+
+counter = 0 
+
+While (counter < 6) 
+
+MessageBox.Show(counter) 
+
+counter = counter + 1 
+
+End While 
+
+End Sub 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+النوع الثاني: الدالة التكرارية ا×ع ۴0١...‏ : 
+
+
+الدالة (٧١٠ا )۴٠١۲‏ تقوم بتنفيذ تكرار الكود أو الجملة البرمجية المحصورة 
+بين العدد أو القيمة الأولى(الابتداثية) من أعداد التكرار والقيمة النهاثية التي 
+تتوقف عندها حلقة التكرار. 
+
+
+القاعدة المتبعة: 
+For [variable] = Start To End‏ 
+State ment1‏ 
+Statement2‏ 
+
+
+Next [Variable] 
+
+
+مثال تطبيقي علص الدالة التكرارية ۴٥١... ٥×٤‏ : 
+
+
+تحليل التطبيق: تصميم برنامج يقوم بتنفيذ الحلقة التكرارية للمتغير (ة) 
+بين القيمة الأولى (0) وتتزايد إلى أن تصل إلى القيمة النهاثية (10) التي 
+تتوقف عندها الحلقة التكرارية مع إظهار أعداد التكرار في كلا من مريع النص 
+0X1‏ e×)6ا‏ ورسالة 0X‏ e8وNessa‏ في نفس الوقت. 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+يتم كتابة الكود التالي عند النقر المزدوج علص أداة الزر ۴0۴ 
+Loop‏ : 
+
+
+Private Sub Button1_Click(ByVal sender As System.Object, BYy- 
+Val e As System.EventArgs) Handles Button1.Click 
+
+Dim a As Integer = 0 
+
+"بداية الحلقة التكرارية من العدد 0 الص 
+
+العدد النهاثئي 10 الذي يتوقف عنده التكرار" 
+
+For a = O To 10 
+
+TextBox1.TexC = a 
+
+MessageBox.Show(""The value of a is:" & a) 
+
+Next a 
+
+End Sub 
+
+
+النوع الثالث: الدالة التكرارية 00...1٠0٧‏ : 
+
+
+تستخدم هذه الدالة في الاستمرار في تكرار تنفيذ الكود المرفق لها وبالتالاي 
+على المبرمج وضع الشرط الذي يؤدي إلى إيقافها ضمن الكود المرفق 
+باستخدام 00 6×1 التي تخرج من الحلقة التكرارية وليس من الإجراء كله. 
+ولهذه الدالة Do-While-Loop. Do-Until-loop : li pli‏ . 
+
+
+القاعدة المتبعة: 
+Do‏ 
+Statement(s)‏ 
+Exit Do‏ 
+Statement(s)‏ 
+Loop‏ 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+حدخل في حلقة تكرارية بإظهار قيمة العداد )›00۸٤۴۲(‏ في رسالة ×N"es539€-‏ 
+
+×80 حتاى تصبح قيمته (3) وبعدها يخرج من الحلقة التكرارية فقط بسبب وجود 
+الأمر البرمجصي 00 ×6 ثم يتم تنفيذ الإجراء الذي يلي الحلقة التكرارية وهو 
+ظهور رسlلة MessageBox ( The loop E€^ded)‏ . 
+
+
+يتم كتابة الكود التالي عند النقر المزدوج علص الزر ٧٠٥ا 0٥0‏ : 
+
+
+Private Sub Button1_Click(ByVal sender As System.Object, ByVal 
+e As System.EventArgs) Handles Button1.Click 
+
+Dim counter As Integer 
+
+counter = 0 
+
+Do 
+
+IF counter = 3 Then 
+
+"يستخدم هذا الأمر البرمجي للخروج من الحلقة التكرارية فقط“ 0٥‏ ٤أ×ع‏ 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+MsgBox("The loop Ended”) 
+End |F 
+
+MsgBox(counter) 
+
+counter = counter + 1 
+
+Loop 
+
+MsgBox("The loop Ended”) 
+End Sub 
+
+
+النوع الرابع: الدالة التكرارية ٥٠ا-ع)İ‏ 00-۷ 
+
+
+في هذه الدالة يقوم البرنامج بتكرار الكود المرفق له طالما بقي الشرط 
+محققا على يمين هء )"۷ وعند عدم تحققه فإن البرنامج يخرج من الحلقة 
+التكرارية أي بعكس عمل الدالة ٧٥٠٥ا-)))‏ ۸ لا-00. 
+القاعدة المتبعة: 
+”شرط تكرار اllكلlقة“ Do While‏ 
+Statement1‏ 
+Statement2‏ 
+
+
+Statement(s) 
+ا٥٥٥“ ”انھاء عملية التکرار‎ 
+
+
+يجمع بين الدالة التكرارية 
+
+
+: Exit-Do gDo-While-loop 
+
+
+The narme is:Shelkha 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+تنفیذ برنامج یقوم بإظهار رسالة ×80 9۵ھ۲55 5۷مرات بشکل تکرارري ویوجد بها 
+الاسم المدخل عند إدخال أي اسم في مربع النص ٣١×۲80×1‏ وإيقاف التكرار أو 
+الحلقة التكرارية بإظهار رسالة أخرى تحتوي على كلمة "٤۸0"‏ من خلال الأمر 
+البرمجص 00 ٤)×ع‏ : 
+
+
+يتم كتابة الكود التالي عند النقر المزدوج علص الزر ۷Wه؟؟‏ : 
+
+
+Private Sub Button1_Click(ByVal sender As System.Object, ByVal 
+e As System.EventArgs) Handles Button1.Click 
+
+
+"هذا المتغير يستخدم في عداد التكرار" 1 = Dim i As Integer‏ 
+"المتغير الذي يتم إدخاله في مربع النص كاسم" Dim a As String‏ 
+a = TextBox1.TexC‏ 
+
+
+Do While İi <= 5‏ 
+”شرط تكرار الحلقة وهو اظهار رسالة بالاسم المدخل 5 مرات فقط ” 
+
+
+MessageBox.Show("The name is:" & a) 
+If a = "End" Then 
+Exİi [Do ” €/۸٩۵ "انهاء الحلقة التكرارية باظھار رسالة‎ 
+
+
+End IF 
+
+
+TextBox1.Text = a 
+"اکمال الإجراء عند إدخال اسم في مربع النص واظهار 5 رساثل بالتزايد"‎ 
+
+
+i= i+ 1 
+
+
+”الخروج من الإجراء كله“ Loop‏ 
+
+
+End Sub 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+النوع الخامس: الدالة التكرارية -)٠ ٥٧‏ )| ل-0٥0‏ 
+في هذه الدالة يقوم البرنامج بالاستمرار في تكرار الكود المرفق لها حتى يتحقق 
+الشرط أو الاستمرار في التكرار في حالة عدم تحقق الشرط. 
+القاعدة المتبعة: 
+Do Until (condition)‏ 
+
+
+State mentî 
+Statement 2 
+
+
+Loop 
+
+
+تحليل التطبيق: يقوم هذا التطبيق بالاستمرار في تكرار ظهور مريع الإدخال 
+×80 اام٠|‏ لكتابة الاسم الصحيح فيه في حالة عدم تحقق الشرط بكتابة كلمة 
+خاطئة أو التكرار حتى يتحقق الشرط وذلك بإدخال الكلمة الصحيحة في صندوق 
+الإدخال وهي ."۸6٤-0"‏ 
+
+
+بعد تصميم التطبيق» يتم كتابة الكود التالي من خلال النقر 
+المزدوج على الزر ))أ) ٣لا :0٥0‏ 
+
+Private Sub Button1_Click(ByVal sender As System.Object, BY- 
+
+Val e As System.EventArgs) Handles Button1.Click 
+
+Dim x As String = "Abcd” 
+
+Do 
+
+x = IlnputBox("Please, Enter Correct Name”) 
+
+Loop Until x = "Abcd” 
+
+End Sub 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+تطبيق: مقارنة بين الدالة التكرارية )٥ ٥٧‏ -ا) "00-0 
+Do-While-loop 9‏ 
+
+
+تحليل التطبيق: ينفذ هذا التطبيق حلقة تكرارية لأمر برمجي وهو ظهور تزايد 
+قيمة العدد (١٠ع٠ا٣."١)‏ كل مرة 5 مرات حتى تصبح قيمة العدد (= ٠۴ں‏ 
+0) وبعدها يتوقف عن الحلقة التكرارية. 
+
+
+a DoUntilApp a DoUntilApp 
+
+
+The value is:50 The value is:5 
+
+
+يتم كتابة الكود التالي عند النقر المزدوج علص الزر ا)0 00: 
+
+
+سنلاحظ في الدالة ۶٥٥ا ٣))‏ لا-0٥0‏ إن البرنامج يقوم بالاستمرار في 
+تكرار الكود المرفق لها في حالة عدم تحقق الشرط أو حتى يتحقق الشرط 
+المطلوب وهو بأن قيمة العدد تساوي 50. 
+
+
+Private Sub Button1_Click(ByVal sender As System.Object, ByVal 
+e As System.EventArgs) Handles Button1.Click 
+
+Dim Number As Integer 
+
+Do Until (Number = 50) 
+
+Number = Number + 5 
+
+MsogBox("The value is:" & Number) 
+
+Loop 
+
+End Sub 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+أما في الدالة م١٠ا-ع)Wİ-00‏ يقوم البرنامج بتكرار الكود المرفق لها طالما 
+بقي الشرط محققا على يمين ١٥ا¡"‏ وعند عدم تحققه فإن البرنامج يخرج 
+من الحلقة التكرارية أي بعكس عمل الدالة ٧١٠ا-)) ٠‏ لا-00. وهذا ما لاحظناه 
+عند تطبيق نفس الأمر البرمجي وهو بأن قيمة العدد (50 = ٥٤۲‏ ںا١)‏ لم 
+يتحقق شرط الدالة التكرارية ١١٠ا-ع)İاW-00‏ حيث خرج مباشرة من الحلقة 
+التكرارية وتم تنفيذ الحلقة التكرارية بتغيير شرط تكرار الحلقة وهو بأن قيمة 
+العدد ٤۲>=50(‏ 6 ا"١)‏ كما هو موضح في الكود أو الآمر البرمجي التالي: 
+
+
+Private Sub Button1_Click(ByVal sender As System.Object, ByVal 
+e As System.EventArgs) Handles Button1.Click 
+Dim Number As Integer 
+
+
+Do While Number <= 50 
+
+
+MsogBox("The value is:" & Number) 
+Number = Number + 5 
+
+Loop 
+
+End Sub 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+ضع دائما صورتك التي ترید أن تكون 
+
+عليها في عفلك ومخيلتك ,وستتجه 
+
+تدريجيا نحوها .. اذا لم تهزم نفسك , 
+
+ستهزمك نفسك .. سلم النجاة لا يعاني 
+من الإزدحام في أعلاه 
+
+نابلیون هيل 
+
+کاتب آمریکي 
+
+
+Www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+)۸۲۲۵y( المصفوفات‎ ١ 
+
+
+الدرس الثاني 
+
+
+(Mod Function) öJlaJl 2 
+(Val Functio0۸) öلll|دJl‎ 1 
+
+
+الدرس الأول 
+
+
+www. learn-barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+(Val Functio0۸) öلJl|دلJl‎ 
+
+
+هي الدالة التي تقوم بتحويل القيمة النصية )5]۲)١9(‏ إلى قيمة عددية 
+Val (Text8Box1.1exXغ) :كJlذ Jlûمو (Integer)‏ 
+
+
+تحلیل برنامج : يقوم البرنامج 
+وهي "الجمع " عند إدخال رقمين 
+في مريع النص ]e۴×)60×1,2‏ 
+والنقر علص زر C21٤) 2٤٤‏ لإاظھار 
+الناتج في مربع النص ])لكه۸. 
+
+
+لكتابة الكود أو الأمر البرمجي يتم النقر المزدوج علص زر ١2)٤٥)‏ فيما يلي : 
+Dim a, b As Integer‏ 
+
+
+”تعريف متغيرين ألا وهما الرقم الأول والرقم الثاني في البرنامج“ 
+
+
+"بعد ذلك يتم تحديد مكان أو أداة التحكم لكل متغير في البرنامج مع كتابة 
+خاصية (۷1 0۸ ۸c)‏ ں۴) لاإجراء العملية الحسابية" 
+
+
+a = Val(TextBox1.Text) 
+b = Val(TextBox2.Text) 
+TextBox3.Texl = a + b 
+"تنفيذ العملية الحسابية بين المتغيرين لإظهار الناتج في مريع النص الثالث"‎ 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+(Mod Functio0.) öلllدلنl‎ 
+
+
+تستخدم هذه الدالة لتحديد ما اذا كان الرقم 
+المدخل في التطبيق زوجيا ٤۷٥۸‏ أم فرديا 000. 
+
+
+تحليل البرنامج: في هذا البرنامج يطلب من 
+(لمستخدم ادخال آي رقم في مريع النص ۴×٤-‏ 
+
+
+80×1 وعند النقر علص زر C۸۴٤۴‏ يقوم البرنامج 
+بإرسال رسالة تحدد ما إذا كان الرقم المدخل زوجيا 
+۸ا أم فرديا 000 وذلك من خلال استخدام 
+lلد|Jlلö .Mod Function‏ 
+
+
+:C٣e ٤k يتم كتابة الكود التالي عند النقر المزدوج على الزر‎ 
+Private Sub Button1_Click(ByVal sender As System.Object, ByVal e As 
+System.EventArgs) Handles Button1.Click 
+أ0‎ ۵ A |١۲۴9 ۴۲ "المتغير (العدد) الذي يتم إدخاله في مربع النص"‎ 
+a = [extBox1.TexCt 
+IF a Mod 2 = O0 Then 
+"لو كان باقي قسمة العدد على 2 يساوي 0 فهذا يعني إن العدد زوجي"‎ 
+MessageBox.Show("This is even number”) 
+Else 
+MessageBox.Show("This is odd number”) 
+End IF End Sub 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+المصفوفة : هي نوع من أنواع الدالة التسلسلية ۸٥أاcہں۴‏ اقا م؟S‏ وهي 
+عبارة عن متغيرات مفهرسة (٥ع۷3)i301 )۱۸١۵۴×٥۵‏ تحتوي على بيانات عديدة 
+من نفس النوع ٤م۷٠‏ 0313 وكل مصفوفة لها اسم واحد یمکن استخدامه 
+للرجوع إلى اي عنصر (۸۲٠٨عا۴)‏ فيها وذلك باقتران هذا الاسم بدليل يمثل 
+مكان العنصر فيهاء ويمكن إنشاء مصفوفة لاحتواثها علص أي نوع من أنواع 
+البيانات مثل : النصوص والأعداد الحقيقية والصحيحة وغيرها. وأهميتها تكمن 
+في صناعة أوامر برمجية ))00٥5(‏ قصيرة وبسيطة ذات قوة كبيرة لأنه يمكن بناء 
+15ا1 تتعامل بكفاءة مع المصفوفات مهما کان عدد عناصرها ٣٤ ۸٤5(‏ ۴)اع). 
+
+
+شكل المصفوفة المخزنة في ذاكرة الحاسوب 
+كيفية تنفيذها كأمر برمجي في برنامج الفيجوال بيسك: 
+
+
+Dim (Array Name) As DataType () = New DataType (No. of E 
+{Elements of Array} 
+
+
+"تعريف المصفوفة مع نوع البيانات الموجودة فيها وفهرستها" 
+يتم تعريف العناصر في المصفوفة بطريقتين: 
+
+
+1 {Elements of Array} 
+2  ArrayName(No. of Index) = Element 
+
+
+Then use Loop Functio۸ "öيراركت "إدخال المصفوفة في دالة‎ 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+النوع الأول : المصفوفة من نوع بيانات أعداد صحيحة )۱١۲٤۴۹۴۲(‏ 
+
+
+تحليل التطبيق: من خلال هذا التطبيق يتم تعريف أربعة عناصر ٣٤ ۸٤5(‏ eاع)‏ 
+في مصفوفة من نوع بیانات آعداد صحيحة )۱٣۲٤۲9۴۲(‏ حیث يتم تعیین کل 
+عنصر داخل فهرس المصفوفة (ره۸۲۲ )۱١۵١× ٥۴‏ الذي يبدأ داثئما من الصفر 
+0 إلص 3 ويمكن استرداد هذه العناصر من المصفوفة من خلال تنفيذ الدالة 
+التکراریة ۴٥١-۸ ٤×٤‏ . 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+بعد تصميم التطبيق أعلاهء يتم كتابة الكود التالي من خلال النقر 
+المزدوج علص الزر ۸)€9€۲| ¬3 Declaring and Initializing‏ 
+Array‏ : 
+
+
+Private Sub Button1_Click(ByVal sender As System.Object, ByVal e 
+As System.EventArgs) Handles Button1.Click 
+Dim array As Integer) = New Integer(3) { } 
+“£10, 20, 30, 403 
+
+array(0) = 10 
+
+array(1) = 20 
+
+array(2) = 30 
+
+array(3) = 40 
+
+For İiAs Integer = O To array.Length - 1 
+MessageBox.Show(array(D) 
+
+Next 
+
+End Sub 
+
+
+النوع الثاني : المصفوفة من نوع بيانات حروف )5S٤١)١9(‏ 
+
+
+تحليل التطبيق: من خلال هذا التطبيق يتم تعريف سبعة عناصر (ئ٤۸ ٣e‏ ءاع) 
+في مصفوفة من نوع بیانات حروف )5]۲)١09(‏ وهي أسماء أيام الأسبوع حیث يتدر 
+تعیین کل اسم داخل فهرس المصفوفة ٥۴ ۸۲۲۵۷()we٤۸)6((‏ ×٥۸۵|)الذي‏ يبداً 
+دائما من الصفر 0 إلى 6 ويمكن استرداد هذه الأسماء من المصفوفة من خلال 
+تنفيذ الدالة التكرارية ۴٠١٠١١×‏ وتحديد طول مصفوفة أيام الأسبوع وعند تشغيل 
+التطبيق يتم إظهار أسماء أيام الأسبوع في القائمة (80×1ءا) واستردادها من 
+المصفوفة ((۸)6)٤ء۷)‏ عند النقر علص الزر. 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+al StringArrayApp 
+
+
+بعد تصميم التطبيق أعلاهء يتم كتابة الكود التالي عند النقر المزدوج علص الزر 
+
+
+: Declaring and Initializing String Array 
+Private Sub Button1_Click(ByVal sender As System.Object, ByVal e 
+As System.EventArgs) Handles Button1.Click 
+Dim İAs Integer 
+Dim week(6) As String 
+week(O) = "Saturday” 
+week(1) = "Sunday 
+week(2) = "Monday” 
+week(3) = "Tuesday” 
+week(4) = "Wednesday” 
+week(5) = "Thursday” 
+week(6) = "Friday” 
+For i = O To week.Length - 1 
+ListBox1.ltems.Add(week()) 
+Next 
+End Sub 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+من عناصر المصفوفة 
+
+)Wee))6((‏ في التطبيق يتم تحديد اسم العنصر المطلوب وفهرسته من 
+خلال كتابة الأآمر البرمجي التالي: 
+
+Dim weekName As String = week(0) 
+
+IF week(O) = weekName Then 
+
+MessageBox.Show(week(0)) 
+
+End |F 
+
+
+af StringAûrrayÃApp 
+
+
+كيفية تغيير حجم المصفوفة (٥sizع‌A۸A۲۴ay.R)‏ 
+
+
+یمکن تغییر حجم آي مصفوفة. وتصبح مصفوفة ذات حجم أكبر أو أصغر من 
+العناصر المخزنة بها من خلال الأمر البرمجص (ع۸۲۲3۷.۴۴51z).‏ وهذا يعني تغيير 
+عدد من عناصر المصفوفة أحادية البعد إلى حجم جديد آخر. 
+
+
+تحليل التطبيق: خلال هذا التطبيق يتم تغيير حجم المصفوفة (علء۸6) 
+من الحجم الأصلي المكون من خمس عناصر مفهرسة من 0 إلى 4 وهي 
+€ -0 -€ -8 -۸ التي تظهر في رسالة ۸٤539۵80٨‏ عند تشغيل التطبيق 
+والنقر علص الزر 3)۲۷ 2۸ ع٥كأ۴2٥۸R‏ الى الحجم الجديد المكون من عنصرين 
+مفهرسين من 0 إلى 1 وهي ۸-6 التي تظهر في رسالة ۸۴5539860٨‏ بعد 
+إظهار الحجم الأصلي للمصفوفة عند تشغيل البرنامج. 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+a ResizeApp 
+
+
+بعد تصميم التطبيق أعلاهء يتم كتابة الكود من خلال النقر المزدوج علص الزر 
+Resize an array‏ : 
+
+Private Sub Button1_Click(ByVal sender As System.Object, ByVal 
+
+e As System.EventArgs) Handles Button1.Click 
+
+Dim Abcde As Char() = New Char(4) {} 
+
+Abcde(O0) = "A” 
+
+Abcde() = "B” 
+
+Abcde(2) = "C” 
+
+Abcde(3) = "D” 
+
+Abcde(4) = "€E” 
+
+For iAs Integer = 0 To Abcde.Lenoth - 1“öةيlصİÎJاl ”المصفوفغة‎ 
+
+MessageBox.Show(Abcde(D) 
+
+Next 
+
+”المصفوفة بعد تغيير حجlan“‏ )2 Arcay.Resize(AbCde,‏ 
+
+For iAs Integer = O To Abcde.Length - 1 
+
+MessageBox.Show(Abcde(D) 
+
+Next 
+
+End Sub 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+al ResizeApp 
+
+
+< المصفوفة الحيوية ic ۸ ٣٣y(‏ ةہر0) 
+
+
+في بعض الأحيان قد لا يمكننا معرفة كيف يمكن زيادة حجم المصفوفة وربما 
+
+لا تكون لدينا القدرة علص تغيير حجم المصفوفة في وقت تشغيل البرنامج. و 
+الحل هو المصفوفات الحيوية (۷ )0y۸2٣١۸٤ A۸۲۲۵‏ حيث 
+لها القدرة على تغيير حجمها في آي وقت وهي من 
+بين الميزات الأكثر مرونة ومريحة في ع أكة86 اةuئا۷‏ 
+والتي تساعدك على إدارة الذاكرة بكفاءة. على سبيل 
+المثال» يمكنك استخدام مصفوفة كبيرة لفترة قصيرة 
+ومن ثم تحرير الذاكرة في النظام عندما لا نحتاج إلى 
+استخدامها في المصفوفة. والبديل هو أن يتم تعريف 
+أو اعلان (٤ع۲ة)ءء0)‏ مصفوفة ذات حجم أكبر ومن ثم 
+تجاهل عناصر المصفوفة التي لا نحتاج إليها. 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+ويمكننا التعريف أو الإعلان عن مصفوفة حيوية من خلال إعطاءها قائمة أبعاد 
+أlرغة .(An Empty Dimension List)‏ مثاJ‏ ذلك: )( DİM DyNArray‏ . 
+
+
+ثم تخصیيص العدد الفعلي من العناصر (۸ )€xact number o۴ ele‏ في 
+المصفوفة من خلال الأمر البرمجي التالي مثلا: 
+
+. ReDim DynArray (X +1) 
+
+حيث (×) توضح عدد العناصر في المصفوفة الفارغة أو الأصلية (1+×) هي عند 
+اظافة عناصر اخرى لتعيير حجمها. 
+
+
+حیث تستخدم ۸۴0۳ في الإجراء ١۸٤١٣۴ة)S‏ حيث تكون قابلة لتنفيذ الإجراء 
+statement)‏ eاex>ecutaeb‏ ۸ھ) أثناء وقت تشغیل البرنامج. وهي تدعم نفس 
+
+
+بناء الجملة المستخدمة للمصفوفة الثابتة )۴×٥۴۵0 ۸۲٠۵۷(‏ ويمكنها تغيير عدد 
+العناصر في المصفوفة. 
+
+
+تحليل التطبيق: يقوم هذا التطبيق بتنفيذ المصفوفة الحيوية ^٠۲۵‏ أ۳ 2٠ر0‏ 
+ذات قائمة أبعاد فارغة () ۷ة2۲۲" لتغيير حجم المصفوفة من (2۲۲2۷)2) إلصی 
+"2٠2۷)10(‏ ذات حجم أكبر حيث يتم تخصيص عدد العناصر الفعلية لكل مصفوفة 
+وتجاهل عناصر آخرى من المصفوفة التي لا نحتاج إليها في المصفوفة الأكبر التي 
+تم تغيير حجمها من خلال تنفيذ الامر البرمجي ٥۴۲۷٥ء۸‏ 00ء۸ الذي يستخدم 
+للحفاظ على العناصر الموجودة داخل المصفوفة عند تغيير حجمها. وعند تشغيل 
+البرنامج تظطهر جميع العناصر في المصفوفة قبل وبعد تغيير حجمها في قائمة 
+01 B)ءiا‏ عند النقر علص زر .9S۸0۷W‏ 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+0 فر زم زیا طف O N‏ لە 
+
+
+10 
+20 
+30 
+40 
+S0 
+60 
+70 
+80 
+90 
+0 
+
+0 
+
+
+0 0ا س 
+O‏ 
+
+
+بعد تصميم التطبيق أعلاه. لتنفيذه يتم كتابة الكود عند 
+النقر المزدوج على الزر 0wW٣ة‏ 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+Private Sub Button1_Click(ByVal sender As System.Object, ByVal e As 
+System.EventArgs) Handles Button1.Click 
+
+
+"تحديد مصفوفة حيوية ذات قائمة أبعاد فارغة" ۱۸9۲| Dim marray)0 As‏ 
+"تخصيص عدد من عناصر المصفوفة قبل تغيير حجمها" (۸3۴۴3¥۷)2. R٥00‏ 
+
+marray(0) = 10 
+
+marray(1) = 20 
+
+marray(2) = 30 
+
+
+ReDim Preserve ) 
+
+”تخصيص عناصر أخرى للمصفوفة عند تغيير حجمها“ 
+marray(3) = 40‏ 
+
+marray(4) = 50 
+
+marray(5) = 60 
+
+marray(6) = 70 
+
+marray(7) = 80 
+
+marray(8) = 9O 
+
+
+"دخول عناصر المصفوفة في حلقة تكرارية محددة" ۴0١ i = 0 ۲٥10‏ 
+ListBox1.ltems.Add(İi & vbTab & marray(ÙD)‏ 
+
+إظهار جميع عناصر المصفوفة في ”0×1 6)ئأا ‏ 
+
+Next İ 
+
+
+End SUb 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+النجاح قمة لا يرتقي سلمها إلا 
+أصحاب الهمم العالية لأن همتهم 
+تقودهم إلى المواصلة وإن تعثرت 
+خطاهم 
+
+
+www. learn-~barmaga. com | البرمجة‎ plkî | www. facebook. com/barmej . dz 
+
+
+1 تطبیقات علص أدوات تحکم 
+مختلفة في الفيجوال بيسك 
+
+
+الدرس الثاني 
+
+
+1 تطبيقات على أدوات التحكم 
+والدوال في الفيجوال بيسك 
+
+
+الدرس الأول 
+
+
+www. learn-barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+تطبيقات علص أدوات التحكم 
+والدوال في الفيجوال بيسك 
+
+
+التطبيق الأول: 
+
+
+صندوق أو خانة الاختيار (×680 ٤)‏ ۸ح): هو عنصر أو أداة تحكم يسمح 
+للمستخدم باختيار أكثر من خيار في نفس الوقت من مجموعة معرفة مسبقا 
+من الخیارات والتي قد تکون له قیمتان ۲۲٥e‏ أو ۴۵€ . 
+
+
+يتضمن هذا التطبيق ثلاث خانات اختيار 
+من نوع ×0 C۸٤۸6‏ بداخل صندوق 
+المجموعة والذي يحدد الهوايات ٥6-‏ 
+5اط وله ثلاث خيارات أما خانة الاختيار 
+in9اreveا‏ أو خانة الاختیار ۸9 )مم٥Sh‏ 
+و lèنö‏ lJlخۃتيlر Reading Stories‏ 
+ععند تنفيذ الدالة الشرطية -٤ة)S‏ ۴| 
+e۲‏ لکل خیار وتشغیل التطبیق یتم 
+النقر علص آي خیار أو أكثر من خيار ثم 
+النقر علص الزر CK٥۴‏ لتنفيذ الاجراء 
+وهو اظهار رسالة ۸٥5529680٨‏ تأکید 
+على تحقق الشرط عند النقر علص آي 
+من الخيارات الثلاثة ويستخدم الزر ٤)×ع‏ 
+للخروج من التطبيق. 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+IF CheckBox1.Checked = True Then 
+
+MessageBox.Show("l like travelin9(:”) 
+
+End IF 
+
+IF CheckBox2.Checked = True Then 
+
+MessageBox.Show("l like shoppin9(:”) 
+
+End If 
+
+IF CheckBox3.Checked = True Then 
+
+MessageBox.Show("l like Reading Stories(:”) 
+
+End |F 
+
+ويتم كتابة الكود التالي عند النقر المزدوج علص أداة الزر ٤×٤‏ للخروج من 
+التطبيق: ٤۸۵‏ 
+
+
+تنفيذ العمليات الحسابية عن طريق الأمر البرمجص (×80ع39ةN"e55)‏ 
+
+
+تصميم وتنفيذ برنامج يقوم بإظهار رسالة ×۴60وةءء٤"‏ لعددين مع إجراء 
+العمليات الحسابية عليهما لإظهار الناتج من خلال تحدید آربعة آزرار ۸٥٤ا8u‏ 
+للعمليات الحسابية وهي N)» 0i۷(‏ .506 .۸00) وكتابة أو تنفيذ الآوامر البرمجية 
+فيه : 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+يتم كتابة الكود التالي عند النقر المزدوج علص كلا من الأزرار 
+Add. Sub. Mul. Div‏ : 
+
+
+Add Button : 
+
+Private Sub Button1_Click(ByVal sender As System.Object, 
+ByVal e As System.EventArgs) Handles Button1.Click 
+MessageBox.Show(" 10 +10 " & "=" &10 +10) 
+
+End Sub 
+
+Sub Button : 
+
+Private Sub Button2_Click(ByVal sender As System.Object, 
+ByVal e As System.EventArgs) Handles Button2.Click 
+MessageBox.Show(" 15 -10 " & "=" &15 -10( 
+
+End Sub 
+
+Mul Button : 
+
+Private Sub Button3_Click(ByVal sender As System.Object, 
+ByVal e As System.EventArgs) Handles Button3.Click 
+MessageBox.Show(" 10 *10" & "=" &10 * 10) 
+
+End Sub 
+
+Div Button : 
+
+Private Sub Button4_Click(ByVal sender As System.Object, ByVal e 
+As System.EventArgs) Handles Button4.Click 
+MessageBox.Show(" 15/5" & "=" &15 / 5) 
+
+End Sub 
+
+
+أنواع المتغیرات e5(‏ مرآ esاbھVari)‏ : 
+يقوم هذا التطبیق بتنفیذ إجراء بسيط وهو إظهار رسالتين ×60 ٥529ع"‏ الاولی 
+تحتوي على متغير من نوع 5۲1١09‏ والثانية تحتوي علص متغیر ثاني من نوع 
+eوteہا‏ عند تشغيل البرنامج أو التطبيق والنقر علص زر مرآ ۷۲)1٤‏ . 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+لتنفيذ التطبيق يتم النقر المزدوج علص أداة الزر ءمرآعا6ة۲İة۷‏ : 
+
+
+Dim StudentName As String = "Sheikh2" “ٍريغۂتةnll ”تعريفذف‎ 
+Dim StudentAge As Integer = 25 
+MessageBox.Show(StudentName, "StudentName ”) 
+”اظهار رسالة ببيانات المتغير“‎ 
+
+MessageBox.Show(StudentAge, StudentAge) 
+
+
+من خصائص الدالة :5€616٤ ٤35€‏ عند استخدام إحدى المعاملات 
+المنطقية مثل (>.<ح =>.=<. <>...) يتم اضافة (كا) بعد كل حالة (56€ة)). 
+
+
+تحليل التطبيق: في هذا البرنامج أو التطبيق يوجد للمتغير أكثر من حالة حيث أن 
+في الحالة الأولى إذا كان العمر المدخل 12 فستظهر رسالة بالمرحلة التي يكون 
+فيها الشخص خلال هذا العمر وهو بأنه قاصر على حسب القانون وفي الحالة 
+الثانية إذا كان العمر المدخل 15 فإنه مكلف بحسب القانون المدني وهكذا... وهذا 
+يعني إنه في عمر معين (المتغير فاي البرنامج) توجد حالة خاصة له ويتم تحديده 
+
+
+www. learn-barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+الان يف لك إفتلذك رإدارة الشرغات 
+
+
+:٤۸٤٤١ ۸9۴ يتم كتابة الكود التالي عند النقر المزدوج علص أداة الزر‎ 
+Private Sub Button1_Click(ByVal sender As System.Object, ByVal e As 
+System.EventArgs) Handles Button1.Click 
+
+Dim age As Integer 
+
+age = TextBox1.TexCt 
+
+Select Case age 
+
+Case 12 
+
+(”أنت قاصر بحسب llلlëنgنj“( MessageBox.Show‏ 
+
+Case 15 
+
+(”أنت مكلف بحسب القانون lالمدني“( Message80ox.Show‏ 
+
+Case 18 
+
+(”يحق لك الآن امتلاك الشركات وllلlدlرö“( MessageBox.ShoW‏ 
+
+Case 40 
+
+MessageBox.Show (“رlةgلl‎ ةlحرم (”دخلت‎ 
+
+Case 65 
+
+MessageBox.Show (“دaclتتll‎ nc ”بلغت‎ ( 
+
+Case Else 
+
+Message8ox.Show (“JرلlخÎ‎ تlمnglعم”)‎ 
+
+End Select 
+
+End Sub 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+(For-Next- loop & O0 l00٧) مقارنة بين الدالة‎ 
+
+
+تطبيق مكون من آداتي زر كل واحد منهما يقوم بتنفيذ إجراء أو عملية التكرار 
+للأمر برمجي وهو العد من 1 إلص 10 باستخدام الدالة التكرارية ٤×ع ۴0١..."‏ 
+للتكرار من القيمة الابتداثية (1) وينتهي التكرار عند القيمة النهاثية (10) عند 
+تشغيل التطبيق والنقر على الزر الأول. أما بالنسبة للزر الثاني يقوم بتنفيذ 
+حلقة تكرارية وشرط تكرار الحلقة هو عد الأعداد الأصغر من أو يساوي 10 
+من خلال تنفيذ أمر برمجي باستخدام الدالة ٧١٠ا-ع)Wİ-00‏ وإظهار نتيجة 
+الحلقة التكرارية لكل من أداتي الزر في القائمة 0×1 18ا عند تشغيل البرنامج. 
+
+
+al ForloopDoloopApp 
+
+
+| Count fram 1 to 1Û using For 
+
+
+loop 
+
+
+ف فع قا طلے ا ا لد کے تا س 
+
+
+| Count from 1 to 10 using De 
+loop 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+يتم كتابة الكود التالي عند النقر المزدوج على أداتي الزر التاليتين: 
+
+
+Count from 1 to 10 using For loop : 
+
+Private Sub Button1_Click(ByVal sender As System.Object, ByVal e 
+As System.EventArgs) Handles Button1.Click 
+
+Dim İAs Integer 
+
+ListBox1.ltems.Clear() 
+
+”تنفيذ الحلقة التكرارية من القيمة الابتدائية (1) إلى أن تنتهي عند القيمة 
+النهاثية (10) 10 10 1= i‏ ۴0° 
+
+ListBox1.ltems.Add(D 
+
+Next İ 
+
+End Sub 
+
+
+Count from 1 to 10 using Do loop : 
+Private Sub Button2_Click(ByVal sender As System.Object, ByVal e 
+As System.EventArgs) Handles Button2.Click 
+Dim a As Integer 
+
+a =1 
+
+ListBox1.ltems.Clear() 
+
+Do While a <= 10 
+
+”شرط تكرار الحلقة هي عد الأعداد الأصغر من 
+
+أو يساوي (10) وبعدها تتوقف الحلقة التكرارية“ 
+
+ListBox1.ltems.Add (a) 
+
+a =a +1 
+
+Loop 
+
+End Sub 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+المۋقت )١)"٤۲(‏ 
+وو إحدى أدوات التحكم الموجودة في -ا٥ه٠٠‏ 
+×80 فاي برنامج الفيجوال بيسك وهو الذي 
+يقوم بتنفيذ الإجراء الخاص به وتوقيته كل 
+مدة محددة تحدد بثانية. ومن خلال التطبيق 
+
+فاي برنامج الفيجوال بيسك: 
+
+
+25 | 1103:15 20 
+08-17-2014 08-17-2014 
+
+
+E EY 
+
+
+(وقت تشغیل المۋؤقت ۲٣۴۴۲‏ ووقت ايقافه) 
+
+
+www. learn-barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+بعد تصميم هذا التطبيق. يتم كتابة الكود التالي عند النقر 
+المزدوج علص کلا من ۲۲٣٤۲۱‏ وأداتي الزر S٩٤‏ و مهt؟:‏ 
+
+
+Private Sub Timer1_Tick(ByVal sender As System.Object, ByVal e 
+As System.EventArgs) Handles Timer1.Tick 
+
+"الكود الذي يكتب في المؤقت هو تحديد بداية الوقت وتزايده كل 
+
+ثانية في مربع النص “)۲٣٤(‏ 
+
+Dim a as integer 
+
+a = Val ) 
+
+TextBox1.Text = Val (TextBox1.Text + 1) 
+
+Label3.Text = TimeString "تٽJقagll‎ رlاkطزظضlJ"‎ 
+
+TextBox2.1ext = Date5)/¡^9 " 'لإظهار التاريخ‎ 
+
+End Sub 
+
+Private Sub Button1_Click(ByVal sender As System.Object, ByVal e 
+As System.EventArgs) Handles Button1.Click 
+
+" كود تشغيل و تنفيذ الاإجراء الخاص بالمؤقت كل ثانية"() 1i" ٤٨1.5S٤2 ٣٤‏ 
+End Sub‏ 
+
+Private Sub Button2_Click(ByVal sender As System.Object, ByVal 
+e As System.EventArgs) Handles Button2.Click 
+
+Timer1.StoP () 
+
+”كود إيقاف تنفيذ الإجراء الخاص بالمؤقت كل ثانية“ 
+
+End Sub 
+
+
+القائمة (×٥86)ءiا)‏ 
+
+
+هي أداة من أدوات التحكم في البرنامج وتستخدم للاختيار بين عدة اختيارات 
+و تصلح عندما يكون عدد الاختيارات كبيرا وذلك من خلال سرد أو إدراج أو كتابة 
+مجموعة من العناصر (الاختيارات) بداخلها. 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+بعد أن يتم تصميم التطبيق أعلاهء يتم كتابة الكود التالي عند 
+النقر المزدوج علص الڵأزرار Close g Clear g E.)‏ : 
+Private Sub Button1_Click(ByVal sender As System.Object, ByVal e‏ 
+As System.EventArgs) Handles Button1.Click‏ 
+”لإضافة عناصر في القاثمة“ (غ×ms.Add(1exE8ox1.1e ListBox1.Ite‏ 
+Or ListBox1.ltems.AQdd (“new item”)‏ 
+End Sub‏ 
+
+
+Private Sub Button3_Click(ByVal sender As System.Object, ByVal e 
+As System.EventArgs) Handles Button3.Click 
+
+”لحذف أي عنصر من مريع النص“ 2۲)0ع)٤.80×1٤×1e‏ 
+
+End Sub 
+
+Private Sub Button2_ Click(ByVal sender As System.Object, ByVal e 
+As System.EventArgs) Handles Button2.Click 
+
+End 
+
+End Sub 
+
+
+www. learn-barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+مربع السرد أو التحرير ( ×080 )٤C٥ ٣۸b‏ 
+
+
+مربع السرد أو التحرير ×80 600 :٤00۸‏ هو إحدى أدوات التحكم الموجودة 
+فاي البرنامج وهو الذي يجمع بين القائمة ×60]ءأا ومريع النص ×۴×]00] 
+ويحتوي على العديد من الاختيارات او العناصر بداخله حيث يستخدم للاختيار 
+بين متعدد و يصلح عندما يكون عدد الاختيارات كبيرا. 
+
+
+1 
+
+
+بعد تصميم التطبيق أعلاه يتم كتابة الكود التالي عند النقر 
+المزدوج علص الأjرار‏ .00ھ Add «Clear. Show. How much u‏ 
+Exit‏ : 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+Private Sub Button1_Click(ByVal sender As System.Object, 
+ByVal e As System.EventArgs) Handles Button1.Click 
+ComboBox1.ltems.AQdd("Fruit”) 
+ComboBox1.ltems.Add("Vegetable”) 
+ComboBox1.ltems.AQdd("Meat”) 
+ComboBox1.ltems.Add("Softdrink”) 
+
+ا 
+ComboBox1.ltems.AdQdd(“Snack‏ 
+ComboBox1.ltems.Add(ComboBox1.Text)‏ 
+
+End Sub 
+
+
+”لحذف العناصر كلها“ Clear But))^:‏ 
+
+Private Sub Button2_ Click 1(ByVal sender As System.Object, 
+ByVal e As System.EventArgs) Handles Button2.Click 
+ComboBox1.ltems.Clear () 
+
+End Sub 
+
+
+Show Butt0^: “دaرسږلا ”لمعرفة أي عنصر تم اختياره من مربع‎ 
+Private Sub Button4_Click(ByVal sender As System.Object, 
+ByVal e As System.EventArgs) Handles Button4.Click 
+MessageBox.Show(“You Select” + ComboBox1.Text”) 
+
+End Sub 
+
+
+How much u add Butt0¬ : ”لمعرفة عدد العناصر الموجودة في مربع الږسرد“‎ 
+Private Sub Button5_Click(ByVal sender As System.Object, ByVal e 
+As System.EventArgs) Handles Button5.Click 
+MessageBox.Show(ComboBox1.ltems.Add(ComboBox1.Text)) 
+End Sub 
+
+
+٤×٤ 6u) ٥۸: ”للخروج من التطبیق“‎ 
+Private Sub Button3_Click(ByVal sender As System.Object, 
+
+
+ByVal e As System.EventArgs) Handles Button3.Click 
+End 
+End Sub 
+
+
+www. learn-barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+توضيح آلية عمل الشريط المتحرك 
+۴٥95 831(‏ ) عند تحمیل آي برنامج 
+
+
+الشريط المتحرك 83۲ :۴)09)٥۴55‏ يمثل عنصر تحكم في البرنامج وهو 
+عبارة عن شريط التقدم يتم استخدامه لتوفير ملاحظات مرثية للمستخدمين 
+حول وضع بعض المهام في التطبيق المبرمج بحيث تظهر حركة الشريط الذي 
+يملا من اليسار إلى اليمين حتى يتم الانتهاء من تلك المهام او الإجراءات 
+وبالتالي يكتمل الشريط ويتوقف عن الحركة. ومثال ذلك يظهر هذا الشريط 
+في البرامج أثناء عملية تحميل هذه البرامج أو إعادة تحميلها. 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+لبداية حركة 83۲ ۴۲٠١9۲٠55‏ يتم النقر على الزر 53۲٤‏ مع ظهور نسبة التحميل 
+المثوية أسفل الشريط وعند إكمال التحميل تظهر كلمة ١11ء!!‏ في أداة التسمية 
+1ا مع تغير لون خلفية أداة التسمية ولون الخط في نفس الوقت. وعند 
+إعادة التحمیل من خلال الشریط 83۲ ۴۴٠١9۲۲5‏ يتم النقر علص الزر ۸٥5۴۲‏ وترجع 
+كلمة أءة8 1ء۷ بظهور في 11٤20ا‏ مع تغير لون خلفية أداة التسمية ولون 
+الخط وتصبح نسبة التحميل 0%. 
+
+ملاحظة: يضاف المؤقت ١٠١٤۲‏ في هذا البرنامج حيث يتم تحديد مدة زمنية 
+معينة مع الشريط 83۲ ۴۲١9۲٠55‏ أثناء عملية التحميل حتى اكتمال المهمة أو 
+الإجراء. 
+
+
+يتم كتابة الكود التالي عند النقر المزدوج على المؤقت ١٣٤۲1‏ 
+
+
+:Reset g Start jll وأدات‎ 
+Private Sub Button1_Click(ByVal sender As System.Object, 
+ByVal e As System.EventArgs) Handles Button1.Click 
+OTimer1.Sغ2]غ ”تشغيل المۋقت“‎ 
+
+End Sub 
+
+Reset Button : 
+
+Private Sub Button2_Click(ByVal sender As System.Object, 
+ByVal e As System.EventArgs) Handles Button2.Click 
+Timer1.Sغ0٧0‎ )( ”ايقاف المۋقت“‎ 
+
+”انتهاء التحميل في lلشريطD“‏ 0 = ProgressBar1.Nalue‏ 
+
+”اظهار هذه الكلمة عند اعادة llتحميJ“ "Label\1.Text = "Visual 83asic‏ 
+”تغيير لون خلفية الكلمة“ Label1.BackColor = Col0(.6re۸‏ 
+
+Label1.ForeColor = Color. Brown “طخll ”تغيير لون‎ 
+
+”النسبة المثوية عند الاعادة“ "0%" = )×عe12.1طL2‏ 
+
+End Sub 
+
+
+www. learn-barmaga. com | البرمجة‎ pî | www. facebook.com/barmej . dz 
+
+
+:Timer 
+
+
+Private Sub Timer1_Tick(ByVal sender As System.Object, ByVal e As 
+System.EventArgs) Handles Timer1.Tick 
+
+”حركة الشريط وتزايده بمقدار نقطة“ 0۸1 Progres583)1.|۸0°۲۴‏ 
+
+”عند اكتمال حركة الشريط أو اكتمال التحميJل“‏ 100 = IF Progress8a/1.Nalue‏ 
+Then‏ 
+
+” ” 0ااHe‏ ”تظهر في أداة التسمية كلمة آخرى وهي e)1.۲٥×٤ = "٥)1١‏ ھا 
+"تغيير لون خلفية الكلمة" Label1.BackColor = C0l07.6010‏ 
+
+Label1.ForeColor = Col0(.Gray “طخll ”تغيير لون‎ 
+
+End If 
+
+”تزايد النسبة المثوية أثناء عملية التحميل“ .1) ۴۲09۲٥5583‏ = غ×٥12.1٥La60‏ 
+Value & ("%") End Sub‏ 
+
+
+شریط القواثم ماءt؟ ۲٥0۵1‏ و أداة 
+التنقل بين الصفحات 1b ٥0۸٤۲٥1‏ 
+
+
+شريط القوائم م۲٤5 :٠٠١1‏ هو شريط المهام الذي يوجد في أعلى صفحة آي 
+برنامج أو تطبيق وهو عنصر تحكم في برنامج الفيجوال بيسك ويتضمن بداخله 
+مجموعة من الخانات التي تعتبر بمثابة خيارات للبرنامج حيث أن من خلالها يمكن 
+حفظ ملف أو اختيار صورة أو حذف معلومات أو الانتقال الى صفحات أخرى من 
+التطبيق أو الخروج من التطبيق وغيرها من الخيارات من خلال تحديد خيار لكل خانة 
+وكتابة أمر برمجي متعلق بها. 
+
+أداة التنقل بين صفحات البرنامج )٥۸۴١١1‏ 1۵6: عبارة عن عنصر تحكم في برنامج 
+الفیجوال بيسك ویستخدم في شاشات )۴١١٣١۸۶(‏ آي تطبيق للانتقال من صفحة 
+إلى أخرى في نفس الشاشة مثلا ويمكن أن يتضمن أدوات تحكم أخرى في 
+البرنامج مع تحديد مهام أو إجراءات خاصة بها من خلال الأوامر البرمجية ولها 
+فائدة بانها تقلل او تقلص حجم التطبيق المصمم او المبرمج لعدم استهلاك 
+الکثیر من الشاشات )۴٠١١١۶(‏ في نفس التطبيق . 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+ol Forma 
+
+
+File = | Help =| Exit = fr Images File * Help = Exit = چ‎ Images 
+
+
+TabPage1 TabPage2 | TabPage3 | 
+
+
+al Forma 
+
+
+a4 Formê ف‎ 
+File = Help = Ext = a images 
+Tab?age1 TabPsge2 | TabFage3 | 
+
+
+This ıs Help Form 
+
+
+www. learn-barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+يتم كتابة الكود التالي عند النقر المزدوج علص كل من 
+أدوات التحكم التالية لإظهار إجراءات التطبيق عند تشغيله : 
+
+
+penToolStrig Menultem (File-Open: 
+Private Sub Open Tool Strip Menu Iltem_Click(ByVal sender As Sys- 
+tem.Object, ByVal e As System.EventArgs) Handles Open Tool Strip 
+Menu Item.Click 
+۴0۲۸1.5۸ 0W )( ”لإظهار شاشة أخری“‎ 
+End SUb 
+
+
+CloseProgramToolStrig Menultem (Exit-Close Program) : 
+Private SUb Close Program Tool Strip Menu Item_Click(ByVal sender 
+As System.Object, ByVal e As System.EventArgs) Handles Close Pro- 
+gram Tool Strip Menu Item.Click 
+
+”لاإغلاق التطبيق“ ۸۵ع 
+
+End Sub 
+
+Enter Button : 
+
+Private Sub Button1_Click(ByVal sender As System.Object, ByVal e 
+As System.EventArgs) Handles Button1.Click 
+
+”للإظهار هذا الاسم عند النقر علص jllر“ TextBox1.Text = "Sheikh"‏ 
+
+
+ShowMessageToolStrig Menultem (Helop-Show Message) : 
+
+
+Private Sub Show Message Tool Strip Menu Item_Click(ByVal 
+sender As System.Object, ByVal e As System.EventArgs) Handles 
+ShowMessage Tool Strip Menu Item.Click 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+MessageBox.Show("This is Help Form ”) 
+Show Message) م»ضڈû‎ (Helم‎ ) "لإظهار رسالة في التطبيق عند النقر علص الخانة‎ 
+End Sub 
+
+
+ool Strip Label4 (Images) : 
+
+
+Private Sub ToolStripLabel4 Click(ByVal sender As System.Object, 
+
+ByVal e As System.EventArgs) Handles Tool Strip Label4.Click 
+
+PictureBox1.lmage = My.Resources.Picture!1 
+
+"لإظهار صورة في الصفحة الثانية لأداة التنقل بين الصفحات من خلال النقر علص 
+خانة (M296€5ص|)“‏ 
+
+End Sub 
+
+
+استخدام وکتابة ٣٤۶‏ اا Nu) )i‏ کأمر 
+برمجي في مريع النص ]٥۴×)60×‏ 
+
+
+| Hame Age 
+| Rashid ت‎ 
+| mera 28 
+
+
+www. learn-barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+لتنفيذ التطبيق السابق . يتم كتابة الكود التالي عند النقر المزدوج 
+على الزر ۸)€۴ع٤:‏ 
+
+TextBox1.Text = (“Name” & vbTab & “Age” & vb Tab & “Address”) 
+
+TextBox1.Text &= (vONewLine & “Rashid” & vbTab & “23” & vbTab & 
+
+“Muscat ”) 
+
+TextBox1.Text &= (vbNewlLine & “Ameera” & vbTab & “28” & vbTab 
+
+& “Sohar”) 
+
+ملاحظة: تستخدم ۷0۲٠60‏ للفصل بمسافة بين الكلمة الأولى والثانية في 
+
+السطر (٤٠)ا)‏ وتستخدم ١٤٠)اwWء‏ ل١۷6‏ للانتقال إلى السطر الثاني (2 ٤٣أا)‏ 
+في مربع النص نفسہ ٥×‏ ۴×]6]. 
+
+
+تطبيق برنامج Windows Media Player‏ 
+فاي برنامج الفيجوال بيسك 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+بعد تصميم التطبيق السابق . يتم كتابة الأوامر البرمجية في 
+كل من الأزرار التالية: 
+
+
+"يستخدم هذا الأمر البرمجي في إدراج ملفات الفيديو أو الصوت الموجودة 
+في الجهاز الخاص بك مثلا" 
+If (OpenFileDialog1.ShowDialog = DialogResult.OK) Then‏ 
+AxWindowsMediaPlayer1.URL = OpenFileDialog1.FileName‏ 
+"هذا الكود يتبع رابط الفيديو الذي تم استدعاءه" 
+ييستخدم هذا الكود لتشغيل انلفيديg“‏ -lغr1.CںAxWindowsMediaPlaye‏ 
+controls.play ()‏ 
+
+
+Stop Button : 
+AxWindowsMediaPlayer1.Ctl- 
+controls.stop () 
+
+
+Pause Button : 
+AxWindowsMediaPlayer1.Ctlcontrols. ” gıaديفلل “ايقاف مۇقت‎ 
+pause () 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+من الصعب هزيمة شخص 
+لم يهزمه اليأاس من داخله. 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barme j . dz 
+
+
+www. learn-barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+:)۴٥۲١٣۳١۸( الررسومية‎ 
+
+
+أدوات التحكم ( ٥٥٥۵1 8٥٥)‏ ) المستخدمة للشاشة ( ۴٥١٣١‏ ) : 
+5 أداة تسمية ٤1(‏ 2ا ) 
+
+
+) اe×‎ 600٥) ( مربع نص‎ 4 
+( Button ) رj‎ ölدÎ‎ 2 
+
+
+all Execrisel 
+
+
+ا 
+
+
+ذا خفنت تريد النجات 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+: )Proمe‎ e5 الخصائص(‎ 
+
+
+: ۴٥۲۳ اختيار خلفية للشاشة‎ 
+Background Image 
+
+
+: ۴٥٣٣ الخط المستخدم‎ 
+Time New Roman 
+
+
+: Font Style طhخلl‎ Jلكش‎ 
+Bold 
+
+
+الخط ءعSİz‏ : 
+12 
+
+
+:Student Details ةuoصسږتلl‎ öةادأ لون‎ 
+White 
+
+
+لون خلفية أداتص الزر 8٤٠١‏ و أدوات التسمية 1٤٥۵ا‏ : 
+Silver‏ 
+
+
+مراعاة ما يلمي عند كتابة الكود : 
+
+
+عند تشغیل البرنامج والنقر علص زر ۷۴W‏ يجب إظهار البيانات في مربعات النص 
+×0 ۲×18 بالإضافة إلى إظهار كاأة 0e‏ tمعلStu‏ في أداة التسمية 11٤26ا.‏ 
+إعطاء أمر لأداة الزر 6×٤‏ بإغلاق البرنامج. 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+برنامج لحساب ناتج أي عملية حسابية  +(‏ * /): 
+
+
+يتكون هذا البرنامج من أدوات التحكم التالية: أداة تسمية 
+e1)3(‏ ٥۵ا‏ . مریع نص ]e×0٥×)3(‏ . أداة زر(۸)2٥)٤اںط‏ . 
+
+
+ككرة البرنامج: یستخدم مربعي نص 1 ×e×00ع)‏ و -ا×eع)‏ 
+٥٥× 2‏ لإدخال رقمین مع کتابة ال ۷۵1" c٥۸‏ ں۴ في 
+صفحة الكود لإظهار ناتج العملية الحسابية في مربع النص 
+الثالث 3 ]٠×]00×‏ الذي يختص بخانة "الناتج ". واستخدام 
+أداة الزر ٤٤‏ ة)uء1ة)‏ لإظهار الناتج وأداة الزر C1٠5۴‏ لإغلاق 
+صفحة البرنامج. 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+: Ca) cu) t0۲ ۴٥١٣۳ برمجة الآلة الحانسبة‎ 
+
+
+تصميم الشاشتين ۴0001 Calculator _ Form2 g Calcula0r,_‏ 
+مع كتابة الكود الخاص بكل منهما و مراعاة النقاط التالية : 
+
+
+في الشاشة C21٥1) 0٥۲_۴٥١٣۸1‏ : عند إدخال ثلاثة متغیرات 
+أو أرقام فص ٦۴×۲80×1,2,3‏ والنقر علص كل من العمليات 
+
+
+الحسابية الموجودö‏ è¡ض‏ )0¬sټFuncti Group Box (Math‏ 
+يجب إظهار النتيجة ])لاو؟۴ في مربع النص ۴×]60×4] عند 
+
+
+النقر على الزر .۴١۵‏ ويستخدم الزر ٤×)‏ للخروج من البرنامج. 
+
+
+ت إتادافضقا Cakulator_ Form O‏ او 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+في الشاشة ۴0002 _3)0۲ Calcul‏ : 
+
+
+عند إدخال ثلاثة أرقام في ٦۴×۲80×1,2,3‏ والنقر علص 
+كل من العمليات الحسابية الموضحة من خلال استخدام 
+الزر )A0, Sub, Muا & Div Bu‌))0۸(‏ یجب اظھار النتیجة 
+tاesuِR‏ في مربع النص ۴×]60×4 ویستخدم الزر ٤)أ×€٤‏ 
+
+
+للخروج من البرنامج. 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+برمجة المؤقت لتحديد مدة زمنية معينة لإدخال كلمة السر: 
+
+
+يمكننا استخدام المؤقت ١٣١٤١‏ لكل ما له علاقة بالوقت أو 
+التوقيت. فيمكننا تحديد مدة زمنية معينة لإدخال كلمة السر 
+عند تشغيل البرنامج. قم بتنفيذ برنامج يقوم بطلب كلمة سر 
+ولابد على المستخدم أن يقوم بادخال كلمة السر الصحيحة 
+خلال 10 ثواني .فمثلا لتكن كلمة السر الصحيحة 123456 
+».وإذا تأآخر المستخدم عن إدخال كلمة السر خلال 10 ثواني 
+فسيغلق البرنامج. 
+
+
+ee SE j 
+
+
+قم بكتابة كامة السر خلال 15 ثاتية وإلا سنقوم أسفين بإغلاق البرتامج 
+
+
+سسس 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+تصمیم الفورم مم۲8B0×A۸ءنا‏ مع کتابة إجراء أو كود لکل 
+من الأزرار الموجودة: 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+تصميم الفورم WhileConditio^ App‏ كما هو 
+موضح بالشكل التالي : 
+
+
+وتنفيذ الدالة التكرارية ti )i0۸ ۴0۸٤٤0۸‏ e‌مRe‏ باستخدام 
+hİle-€n0 While‏ التي توضح تنفیذ برنامج یقوم بإاظهار 
+رسالة 10 مرات بالأعداد المحصورة بين 10 و 20 مع إظهار 
+
+
+كل عدد في مريع النص ٠١×]80×2‏ في نفس الوقت. 
+وتكون القيمة الأولى للمتغير (3) تساو 10 وشرط تكرار 
+الحلقة هو أن تكون قيمة (ة)أصغر من 20 . 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+: Loop For ...Nex) pl برنامج باستخد‎ 
+
+
+تصميم برنامج يقوم بتنفيذ عملية حسابية (+-.*./) لعددين مع 
+استخدام ...."۴×٤‏ ۴۵۲ وتنفيذ النقاط التالية عند كتابة الكود في 
+الزر ۸۵۵ : 
+
+
+تبدأً الحلقة التكرارية بالعدد (1) وهو 
+
+أول عدد من أعداد التكرار. 
+
+وتنتهي الحلقة التكرارية بالعدد (10) 
+
+وهو الذي يتوقف عنده التكرار. وتمثل 
+
+الاعداد من 1 إلى 10 (العدد الثاني Da‏ ا 
+في العملية الحسابية). ج 2 
+عند إدخال آي عدد صحيح في | 
+
+مربع النص ٠۴×]60×1‏ (وهو العدد 
+
+الأول في العملية الحسابية) والنقر 
+
+علص أداة الزر ۸00 ستظهر العملية 
+
+الحسابية للعددين وحاصل جمعهما 
+
+في القائمة 5)60×1)ا. 
+
+تنفيذ الإجراء المختص بكل من الأزرار 
+
+.Clear. Delete. EXİ :öيلlتll‎ 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+برنامج الاستماع لسور القران الكريم : 
+
+
+یتم برمجتہ من Windows Media م»lدèةتwl Jll‏ 
+Py‏ في برنامج الفيجوال بيسك وكتابة الأوامر 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+تصميم الفورم م۴۸0 uاءİ٥۴اcءاعS‏ التي تتضمن أدوات 
+التحكم التالرة: 
+
+أداة تسمية (٤ط2ا)‏ 
+
+(Butto۸) رj‎ ölدÎ‎ 
+
+(Picture Box) öةروصلا صندوق‎ 
+
+اطار المجموعة (×80 مpںuہ۲ں6)‏ 
+
+(Radio Bu t00) أداة الاختيار‎ 
+
+
+ثم كتابة برنامج يتضمن النقاط التالية : 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+كتابة أوامر برمجية لكل أداة اختيار في البرنامج لإظهار صورة 
+عند الضغط علص كل من أدوات الاختيار مع إظهار اسم كل 
+صورة في أداة التسمية 11٤20ا‏ عند تشغيل البرنامج. 
+
+
+تعریف متغیر عام ع۲31٥۷‏ )ں۴ من نوع بیانات )۱۸۲٤۴9۵€۲(‏ 
+لتحديد رقم لكل صورة متعلقة بأداة الاختيار المحددة. 
+
+
+في أداة الزر (>>): يتم كتابة أمر برمجي لإظهار كل صورة 
+واحدة تلو الآأخرى من الأعلىي م0] إلى الأاسفل 00۷0 من 
+خلال تنفيذ الدالة الشرطية 5])2]٤۴0٨١۴۸۲(‏ ۴|) وتحديد حالة لكل 
+صورة في صندوق الصورة 60×1 ٣)٤] ۲٤١‏ عند الضغط علص 
+أداوت الاختيار الأريعة من خلال تنفيذ الدالة (٥5ةC€‏ اء اءS)‏ 
+لتغيير إظهار الصور عند تشغيل البرنامج من خلال الضغط علص 
+أداة الاختيار المتعلقة بكل صورة. 
+
+
+في أداة الزر (<<): يتم كتابة أمر برمجي لإظهار كل صورة 
+واحدة تلو الأخرى من الأاسفل ٠W‏ إلى الأعلص م٥])‏ من 
+خلال استخدام نفس الدوال ۴۸٤٤٥۸‏ التي سيتم تنفيذها 
+فص أداة الزر (>>) . 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+وفي الختام نتمنى أن يكون هذا الكتاب قد نال إعجابكم واستحسانكم. 
+ونأمل أن نكون من خلاله قد تمكنا من إثارة شعلة إهتمامك بالفيجوال 
+بيسك ليكون بداية الطريق لك نحو التعمق في هذا البرنامج الجميل 
+ذو التطبيقات الكثيرة والمتعددة . وحال هذه اللغة من حال ساثر 
+
+
+لعات البرمجة » تقوى بالممارسة والتجربة المستمرة وتندثر وتنسی 
+في حالة ركنها علص الرف. ف البرمجة ليست مجموعة 
+من المعلومات المسلية وإنما أداة للتطوير 
+الخلاق. نفع الله بكم ووجهكم لما فيه الخير. 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+المصادر 
+
+
+: )86ہە)s( الکتب‎ 
+1 David |. Schneider, An Introduction To Programming Using 
+Visual Basic 2005 . (2006). Publishing by: Person Educa- 
+tion Inc, Upper Saddle River, NJO7458. Sixth Edition 
+2 P.J.Deitel & H.M.Deitel, Visual Basic 2008 (How to Pro- 
+gram). (2009). Publishing by: Person Education Inc, Up- 
+per Saddle River, New Jersey 07458. Ninth Edition 
+: )!۸)٤۲۸٤٤( مواقع الانترنت‎ 
+1 htto://www.abahe.co.uk 
+
+
+2 http://www.kutub.info 
+
+الكتب الاإلكترونية / المدونات البرمجية : 
+
+1 اسم الكتاب: فيجوال بيسك 2008 خطوة خطوة 
+المۋلف: Michael H3lvo0rs00‏ 
+غففذحة Jlكتlبq‏ ئj: http://www.amazon.com/Microsoft-Vis-‏ 
+ual-Basic-Step/dp/0735625497‏ 
+ترجمة: مروان المفلحي . المدونة البرمجية: ۸٤٤p ://۸3۲W۷3۸۷6.‏ 
+blogspot.com‏ 
+الموقع: http://Vb4arab.coN/Vb‏ 
+
+Microsoft Visual Basic 2010 Express :بlتكلl اسم‎ 2 
+http://alogharism.bl09s00۲.°0W مدونة الجوھريزم:‎ 
+
+3 اسم الكتاب: 6.0 Learn The Basics In Visual 82asic‏ 
+تألیف واعداد: درید عبدالله 
+تحمیل الکتاب من موقع: ثwww.Kutub.i^۴‏ 
+كتب ونشر بواسطةڌ: Prelware Associatİi0^‏ 
+موقع : 
+فيديوهات تعليمية لبعض تطبيقات برنامج الفيجوال بيسك عن طريق 
+فيدgı /http://algoharism.blogspot.com/search/la2be|l‏ 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+نحن في القرية الهندسية نحلم بجيل من الأطفال 
+والشباب يجد متعته في العلم وإكتساب المعرفة. ل( 
+بمستقبل مشرق ينافس فيه أبناءنا عباقرة العالم ويتفوقون 
+عليهم بجد وشغف ولهذا نعمل جاهدين علص تقديم العلوم 
+بطريقة مسلية تنافس البداثل المتوفرة من ألعاب الفيديو 
+ومشاهدة التلفاز. العالم من حولنا يتطور بسرعة رهيبة في 
+مختلف مجالات التكنولوجيا الرقمية والإلكترونية ومن واجبنا أن 
+نسعى لمواكبة التطور والحداثة ليس بالقيل والقال وإنما 
+بالعلم والعمل. و0اأ يمكننا أن نصنع التغيير ! 
+
+
+فهد السيابي 
+الرئيس التنفيذي 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook .com/barmej . dz 
+
+
+نرجو أن نكون قد استطعنا افادتكم وامتاعكم في عالم برمجة 
+
+الفيجوال بيسك . ولمزيد من المعلومات وللتحقق من إجاباتكم 
+زورو|ا موقعنا على الاإنترنت WWW.€V-C€۸]€/.°CO0WM‏ 
+
+کما یسعدنا قراءة آراثکم وتعلیقاتکدمر في حساباتنا علی مواقع 
+التواصل الإجتماعي عبر الوسم #مبرمجو_المستقبل 
+
+
+0 @EngineeringOman O Engineering Village 
+
+
+© @EngineeringVillage EngineeringVillageEV 
+
+
+WWW. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barmej . dz 
+
+
+احترف الأردوينو 
+
+
+القر س لهند سے 
+
+
+ر ب 
+re gaINGYLESE‏ 
+شد جو 
+
+
+احترف الرازبيري با 
+فی ۱۰ ایام 
+
+
+القربح 
+
+
+ERKEK FERINGY LLAGE 
+
+
+الأو تو کار 
+
+
+في ۵ ایام 
+JTODESK‏ ۵ 
+AUTOCAD‏ 
+کتاب عملي تطبيقي ۰ میسط 
+
+
+احرف اللو ا 
+
+
+WWW 
+. learn 
+-barm 
+aga co 
+: الد‎ 
+مlî‎ | www. faceb 
+ook . co 
+: m/barm 
+e].dz 
+
+
+www. learn-~barmaga. com | البرمجة‎ pî | www. facebook. com/barme j . dz 
+
+
+* كل شخص عليه أن يتعلم برمجة الحاسوب .. لأنه يعلمك كيف تفكر » 
+
+
+* بيل جيتس | مؤسس ميكروسفت | تعلم البرمجة بعمر 13 عام 
+* مارك زوکربیرج | مؤسس الفيس بوك | بدأ باستخدام الحاسوب في الصف الساديس 
+
+
+* جاك زورسي | مۋؤسس شبكة تویتر | أهداه والداه حاسوب وهو بعمر 9 سنوات 
+
+
+#مبرمجو_المستقبل 
+
+
