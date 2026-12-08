@@ -2,39 +2,12 @@
  "section": "handasa",
  "books": [
   {
-   "title": "كتاب الاجتماع الثاني لخبراء المعجم الحاسوبي للغة العربية",
-   "author": "",
-   "type": "dictionary",
-   "bytes": 37922,
-   "path": "dictionary/كتاب الاجتماع الثاني لخبراء المعجم الحاسوبي للغة العربية.txt",
-   "source_catalog": "https://archive.org/details/0882pdf_201912",
-   "title_source": "catalog"
-  },
-  {
-   "title": "إشكالية نقل التكنولوجيا وتوطينها في الوطن العربي رسالة دكتوراه د. جمال العص 1268",
-   "author": "",
-   "type": "letters",
-   "bytes": 610960,
-   "path": "letters/إشكالية نقل التكنولوجيا وتوطينها في الوطن العربي رسالة دكتوراه د. جمال العص 1268.txt",
-   "source_catalog": "https://archive.org/details/0652.pdf1268",
-   "title_source": "catalog"
-  },
-  {
    "title": "البطالة- مركز مصر المحروسة",
    "author": "جروب مجلات قديمة -تلجرام",
    "type": "poetry",
    "bytes": 811718,
    "path": "poetry/البطالة- مركز مصر المحروسة.txt",
    "source_catalog": "https://archive.org/details/044060",
-   "title_source": "catalog"
-  },
-  {
-   "title": "مجلة الدوحة 138 أبريل 2019",
-   "author": "",
-   "type": "poetry",
-   "bytes": 724929,
-   "path": "poetry/مجلة الدوحة 138 أبريل 2019.txt",
-   "source_catalog": "https://archive.org/details/1382019",
    "title_source": "catalog"
   },
   {
@@ -63,15 +36,6 @@
    "path": "poetry/الإمتحان جغرافيا 2 ثانوي ترم 1 ذاكرولي.txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "الامتحان دراسات 1 اعدادي ترم 2",
-   "author": "",
-   "type": "poetry",
-   "bytes": 393842,
-   "path": "poetry/الامتحان دراسات 1 اعدادي ترم 2.txt",
-   "source_catalog": "https://archive.org/details/1-2_20220218_202202",
-   "title_source": "catalog"
   },
   {
    "title": "كتاب عجائب الاقاليم السبعة التى نهاية العمارة وكيف هي وتشقق",
@@ -119,15 +83,6 @@
    "title_source": "filename"
   },
   {
-   "title": "الفائز تكنولوجيا 1 ع ترم 2 ذاكرولي",
-   "author": "",
-   "type": "poetry",
-   "bytes": 265189,
-   "path": "poetry/الفائز تكنولوجيا 1 ع ترم 2 ذاكرولي.txt",
-   "source_catalog": "https://archive.org/details/1-2_20250310_202503",
-   "title_source": "catalog"
-  },
-  {
    "title": "جريدة آفاق 1299",
    "author": "Eiman Al-shammari",
    "type": "poetry",
@@ -155,30 +110,12 @@
    "title_source": "catalog"
   },
   {
-   "title": "العمارة الإسلامية في مصر علياء عكاشة P.d.f كتاب 1082",
-   "author": "",
-   "type": "poetry",
-   "bytes": 159248,
-   "path": "poetry/العمارة الإسلامية في مصر علياء عكاشة P.d.f كتاب 1082.txt",
-   "source_catalog": "https://archive.org/details/1164p.d.f1082",
-   "title_source": "catalog"
-  },
-  {
    "title": "شاشة 1 دبليو دبليو دبليو 3 أحمد خالد توفيق",
    "author": "",
    "type": "poetry",
    "bytes": 133299,
    "path": "poetry/شاشة 1 دبليو دبليو دبليو 3 أحمد خالد توفيق.txt",
    "source_catalog": "https://archive.org/details/1-3_20240723",
-   "title_source": "catalog"
-  },
-  {
-   "title": "11 (حريتي أون لاين)",
-   "author": "",
-   "type": "poetry",
-   "bytes": 102631,
-   "path": "poetry/11 (حريتي أون لاين).txt",
-   "source_catalog": "https://archive.org/details/11-11-1",
    "title_source": "catalog"
   },
   {
@@ -200,24 +137,6 @@
    "title_source": "filename"
   },
   {
-   "title": "تحضير الصف الثانى الثانوى طولى 2018",
-   "author": "",
-   "type": "poetry",
-   "bytes": 74076,
-   "path": "poetry/تحضير الصف الثانى الثانوى طولى 2018.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "رسم بياني خالد أبو عمشة",
-   "author": "",
-   "type": "poetry",
-   "bytes": 72957,
-   "path": "poetry/رسم بياني خالد أبو عمشة.txt",
-   "source_catalog": "https://archive.org/details/100_20241113",
-   "title_source": "catalog"
-  },
-  {
    "title": "الوسيط الاسكندرية الاثنين 16 12 2019",
    "author": "",
    "type": "poetry",
@@ -233,33 +152,6 @@
    "bytes": 69887,
    "path": "poetry/قصة مصورة خالد أبو عمشة.txt",
    "source_catalog": "https://archive.org/details/100_20241113_202411",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الإمكانيات التكنولوجية والنمو الاقتصادي 2265",
-   "author": "",
-   "type": "poetry",
-   "bytes": 69569,
-   "path": "poetry/الإمكانيات التكنولوجية والنمو الاقتصادي 2265.txt",
-   "source_catalog": "https://archive.org/details/1184pdf2265",
-   "title_source": "catalog"
-  },
-  {
-   "title": "مجلة افاق العلم العدد 10 لسنة 2006",
-   "author": "",
-   "type": "poetry",
-   "bytes": 62329,
-   "path": "poetry/مجلة افاق العلم العدد 10 لسنة 2006.txt",
-   "source_catalog": "https://archive.org/details/102006",
-   "title_source": "catalog"
-  },
-  {
-   "title": "مذكرات طالب مبدع",
-   "author": "دار مكتبة المعارف",
-   "type": "poetry",
-   "bytes": 61910,
-   "path": "poetry/مذكرات طالب مبدع.txt",
-   "source_catalog": "https://archive.org/details/1_20261117_20261117_0636",
    "title_source": "catalog"
   },
   {
@@ -353,15 +245,6 @@
    "title_source": "filename"
   },
   {
-   "title": "مذكرة البنيان ٤ع محور ١ أسئلة وأجوبة .شرح ملخص حل اسئلة الكتاب محور ( 1)",
-   "author": "",
-   "type": "poetry",
-   "bytes": 24260,
-   "path": "poetry/مذكرة البنيان ٤ع محور ١ أسئلة وأجوبة .شرح ملخص حل اسئلة الكتاب محور ( 1).txt",
-   "source_catalog": "https://archive.org/details/1_20221118_20221118_0847",
-   "title_source": "catalog"
-  },
-  {
    "title": "تحضير الصف الاول الثانوى ترم تانى 2016 2017",
    "author": "",
    "type": "poetry",
@@ -380,15 +263,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "مذكرة تكنولوجيا الصف الرابع ( 1)",
-   "author": "",
-   "type": "poetry",
-   "bytes": 20290,
-   "path": "poetry/مذكرة تكنولوجيا الصف الرابع ( 1).txt",
-   "source_catalog": "https://archive.org/details/1_20211123_20211123_0518",
-   "title_source": "catalog"
-  },
-  {
    "title": "محور 1 ت 2 محمود يس",
    "author": "",
    "type": "poetry",
@@ -404,15 +278,6 @@
    "bytes": 18905,
    "path": "poetry/مذكرة اوراق عمل ثالث متوسط ف 1 1446 هـ الحلول.txt",
    "source_catalog": "https://archive.org/details/1-1446_202408",
-   "title_source": "catalog"
-  },
-  {
-   "title": "تكنولوجيا المعلومات و الاتصالات الصف الرابع الدرس 1 2",
-   "author": "",
-   "type": "poetry",
-   "bytes": 17469,
-   "path": "poetry/تكنولوجيا المعلومات و الاتصالات الصف الرابع الدرس 1 2.txt",
-   "source_catalog": "https://archive.org/details/1-2_20211009",
    "title_source": "catalog"
   },
   {
@@ -450,15 +315,6 @@
    "path": "poetry/تحليل منهج الكمبيوتر وتكنولوجيا المعلومات للصف الاول والثانى والثالث الإعدادي 20.txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "مرسوم تنفيذي رقم 19 233 يحدد شروط وكيفيات إنشاء الشبكات الموضوعاتية للبحث",
-   "author": "",
-   "type": "poetry",
-   "bytes": 8826,
-   "path": "poetry/مرسوم تنفيذي رقم 19 233 يحدد شروط وكيفيات إنشاء الشبكات الموضوعاتية للبحث.txt",
-   "source_catalog": "https://archive.org/details/19233",
-   "title_source": "catalog"
   },
   {
    "title": "المقررات الدراسية لطلبة قسم تقنية معلومات للعام الجامعي 20172018",
@@ -542,24 +398,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "مجلة التراث العربي العدد 115",
-   "author": "عبدالرزاق",
-   "type": "prose",
-   "bytes": 924582,
-   "path": "prose/مجلة التراث العربي العدد 115.txt",
-   "source_catalog": "https://archive.org/details/115_20200826",
-   "title_source": "catalog"
-  },
-  {
-   "title": "تحول السلطة 1 الفين توفلر",
-   "author": "",
-   "type": "prose",
-   "bytes": 923905,
-   "path": "prose/تحول السلطة 1 الفين توفلر.txt",
-   "source_catalog": "https://archive.org/details/1_20200321_20200321_1511",
-   "title_source": "catalog"
-  },
-  {
    "title": "الإحصاء بلا معاناة ج 1 محمد فهمي",
    "author": "",
    "type": "prose",
@@ -605,15 +443,6 @@
    "title_source": "filename"
   },
   {
-   "title": "العمارة الاسلامية فى الاندلس عمارة القصور ج 1",
-   "author": "",
-   "type": "prose",
-   "bytes": 777213,
-   "path": "prose/العمارة الاسلامية فى الاندلس عمارة القصور ج 1.txt",
-   "source_catalog": "https://archive.org/details/1_20230822_20230822_1519",
-   "title_source": "catalog"
-  },
-  {
    "title": "السلطان عبد الحميد والرقص مع الذئاب ( جزئين ) - مصطفى أرمغان",
    "author": "Maktbty",
    "type": "prose",
@@ -638,15 +467,6 @@
    "bytes": 739313,
    "path": "prose/تاريخ العمارة الاسلامية والفنون التطبيقية بالمغرب الأقصى- الجزء الأول.txt",
    "source_catalog": "https://archive.org/details/01_20200517_20200517_1623",
-   "title_source": "catalog"
-  },
-  {
-   "title": "مهارات التعلم",
-   "author": "",
-   "type": "prose",
-   "bytes": 756281,
-   "path": "prose/مهارات التعلم.txt",
-   "source_catalog": "https://archive.org/details/0_20200103",
    "title_source": "catalog"
   },
   {
@@ -686,15 +506,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "وسائل الاتصال نشأتها وتطورها ج 1",
-   "author": "",
-   "type": "prose",
-   "bytes": 673311,
-   "path": "prose/وسائل الاتصال نشأتها وتطورها ج 1.txt",
-   "source_catalog": "https://archive.org/details/1_20210323_20210323_0338",
-   "title_source": "catalog"
-  },
-  {
    "title": "طفيليات العقل لكولن ولسون 0",
    "author": "",
    "type": "prose",
@@ -728,24 +539,6 @@
    "bytes": 599284,
    "path": "prose/تاريخ عمارة المسجد الحرام بما احتوى من مقام ابراهيم و ب ير.txt",
    "source_catalog": "https://archive.org/details/AAlexandrina-106243",
-   "title_source": "catalog"
-  },
-  {
-   "title": "تاريخ عمارة المسجد الحرام بما احتوى من مقام ابراهي ير ذلك",
-   "author": "\"با سلامة، حسين عبد الله\"",
-   "type": "prose",
-   "bytes": 598599,
-   "path": "prose/تاريخ عمارة المسجد الحرام بما احتوى من مقام ابراهي ير ذلك.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-153194",
-   "title_source": "catalog"
-  },
-  {
-   "title": "العصر الأندلسي- العمارة و الفنون الأندلسية في غرناطة و طليطلة و قرطبة - البروفسور محمد حسن العيدروس",
-   "author": "aghiras",
-   "type": "prose",
-   "bytes": 598494,
-   "path": "prose/العصر الأندلسي- العمارة و الفنون الأندلسية في غرناطة و طليطلة و قرطبة - البروفسور محمد حسن العيدروس.txt",
-   "source_catalog": "https://archive.org/details/1-2011_20220101",
    "title_source": "catalog"
   },
   {
@@ -830,15 +623,6 @@
    "title_source": "filename"
   },
   {
-   "title": "ترجمة ثلاثية بياض الثلج",
-   "author": "سالا سيموكا",
-   "type": "prose",
-   "bytes": 490832,
-   "path": "prose/ترجمة ثلاثية بياض الثلج.txt",
-   "source_catalog": "https://archive.org/details/01_20260713",
-   "title_source": "catalog"
-  },
-  {
    "title": "شاشة 1 اصنع وقتاً أكثر من المتاح جايك ناب وجون زيراتسكي",
    "author": "",
    "type": "prose",
@@ -884,15 +668,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "الإحصاءات والقياسات ومعايير الجودة لتقييم الخدمات المرجيعية الرقمية بالمكتبات 1605",
-   "author": "",
-   "type": "prose",
-   "bytes": 445524,
-   "path": "prose/الإحصاءات والقياسات ومعايير الجودة لتقييم الخدمات المرجيعية الرقمية بالمكتبات 1605.txt",
-   "source_catalog": "https://archive.org/details/0831pdf1605",
-   "title_source": "catalog"
-  },
-  {
    "title": "تاريخ العمارة الاسلامية والفنون التطبيقية بالمغرب الأقصى - الجزء الثاني",
    "author": "عبدالرزاق",
    "type": "prose",
@@ -909,15 +684,6 @@
    "path": "prose/كتاب كتابة البحث العلمي صياغة جديدة عبدالوهاب ابراهيم ابو سليمان.txt",
    "source_catalog": "https://archive.org/details/00104pdf",
    "title_source": "catalog"
-  },
-  {
-   "title": "التكنولوجيا الالكترونية",
-   "author": "",
-   "type": "prose",
-   "bytes": 397293,
-   "path": "prose/التكنولوجيا الالكترونية.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "كتاب دليل الباحث إلى الإقتباس والتوثيق من الإنترنت حمدي عطيفة",
@@ -992,48 +758,12 @@
    "title_source": "filename"
   },
   {
-   "title": "عولمة الوعي بين الانترنت و المعلوماتية",
-   "author": "",
-   "type": "prose",
-   "bytes": 323837,
-   "path": "prose/عولمة الوعي بين الانترنت و المعلوماتية.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "الفائز كمبيوتر 1 ع ترم 2 ذاكرولي",
    "author": "",
    "type": "prose",
    "bytes": 300415,
    "path": "prose/الفائز كمبيوتر 1 ع ترم 2 ذاكرولي.txt",
    "source_catalog": "https://archive.org/details/1-2_20230202_20230202_2119",
-   "title_source": "catalog"
-  },
-  {
-   "title": "كيف نربي أبنائنا فى زمن الانفتاح الإعلامي",
-   "author": "",
-   "type": "prose",
-   "bytes": 308958,
-   "path": "prose/كيف نربي أبنائنا فى زمن الانفتاح الإعلامي.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "العمارة الاسلامية فى مصر",
-   "author": "\"سامح، كمال الدين.\"",
-   "type": "prose",
-   "bytes": 303450,
-   "path": "prose/العمارة الاسلامية فى مصر.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-070394",
-   "title_source": "catalog"
-  },
-  {
-   "title": "تكنولوجيا الرابع ( 1 مذكرة ترم أول 2023)",
-   "author": "",
-   "type": "prose",
-   "bytes": 300608,
-   "path": "prose/تكنولوجيا الرابع ( 1 مذكرة ترم أول 2023).txt",
-   "source_catalog": "https://archive.org/details/1-2023_20230810",
    "title_source": "catalog"
   },
   {
@@ -1073,30 +803,12 @@
    "title_source": "catalog"
   },
   {
-   "title": "القواعد الاساسية فى العمارة المصرية",
-   "author": "",
-   "type": "prose",
-   "bytes": 280841,
-   "path": "prose/القواعد الاساسية فى العمارة المصرية (2).txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "شاشة 1 يوسف يا مريم يامي أحمد",
    "author": "",
    "type": "prose",
    "bytes": 270136,
    "path": "prose/شاشة 1 يوسف يا مريم يامي أحمد.txt",
    "source_catalog": "https://archive.org/details/1_20240519_20240519_1312",
-   "title_source": "catalog"
-  },
-  {
-   "title": "جمهورية التكنولوجيا",
-   "author": "\"بورستين، دانييل ج.\"",
-   "type": "prose",
-   "bytes": 264475,
-   "path": "prose/جمهورية التكنولوجيا.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-065591",
    "title_source": "catalog"
   },
   {
@@ -1115,42 +827,6 @@
    "bytes": 258286,
    "path": "prose/كتاب أدباء الانترنت أدباء المستقبل.txt",
    "source_catalog": "https://archive.org/details/0193pdf_201912",
-   "title_source": "catalog"
-  },
-  {
-   "title": "جمهورية التكنولوجيا",
-   "author": "\"بورستين، دانييل ج.\"",
-   "type": "prose",
-   "bytes": 256780,
-   "path": "prose/جمهورية التكنولوجيا (2).txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-081518",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الإنترنت سلاح الرأسمال العالمي الأمريكي ضد ثقافة العالم العربي",
-   "author": "",
-   "type": "prose",
-   "bytes": 252940,
-   "path": "prose/الإنترنت سلاح الرأسمال العالمي الأمريكي ضد ثقافة العالم العربي.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "العمارة فى صدر الاسلام",
-   "author": "\"سامح، كمال الدين.\"",
-   "type": "prose",
-   "bytes": 213353,
-   "path": "prose/العمارة فى صدر الاسلام.txt",
-   "source_catalog": "https://archive.org/details/AAlexandrina-190289",
-   "title_source": "catalog"
-  },
-  {
-   "title": "أثر التوجه الإبداعي على تحقيق ميزة تنافسية فيصل غازي عبد العزيز عبد الله المطيري 374",
-   "author": "",
-   "type": "prose",
-   "bytes": 192560,
-   "path": "prose/أثر التوجه الإبداعي على تحقيق ميزة تنافسية فيصل غازي عبد العزيز عبد الله المطيري 374.txt",
-   "source_catalog": "https://archive.org/details/0189pdf374",
    "title_source": "catalog"
   },
   {
@@ -1188,24 +864,6 @@
    "path": "prose/شاشة 1 ٢٧ خرافة شعبية عن القراءة ساجد العبدلي عبد المجيد حسين تمراز.txt",
    "source_catalog": "https://archive.org/details/1_20240810_20240810_1814",
    "title_source": "catalog"
-  },
-  {
-   "title": "اثار العمارة فى اجداث سقارة",
-   "author": "",
-   "type": "prose",
-   "bytes": 171377,
-   "path": "prose/اثار العمارة فى اجداث سقارة.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
-   "title": "آثار العمارة في أجداث سقارة - AtharAlImara",
-   "author": "",
-   "type": "prose",
-   "bytes": 170594,
-   "path": "prose/آثار العمارة في أجداث سقارة - AtharAlImara.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "شاشة 1 حالات ريم",
@@ -1316,15 +974,6 @@
    "title_source": "filename"
   },
   {
-   "title": "البيانات الضخمة والتكامل المعرفي",
-   "author": "",
-   "type": "prose",
-   "bytes": 110897,
-   "path": "prose/البيانات الضخمة والتكامل المعرفي.txt",
-   "source_catalog": "https://archive.org/details/13_20210628",
-   "title_source": "catalog"
-  },
-  {
    "title": "الصف الأول الاعدادي التوجيه العام ملخص ونماذج اسئلة عملي ونظري 2019 2020",
    "author": "",
    "type": "prose",
@@ -1340,15 +989,6 @@
    "bytes": 106231,
    "path": "prose/شيء تعلمته في قسم العمارة.txt",
    "source_catalog": "https://archive.org/details/101_20231010",
-   "title_source": "catalog"
-  },
-  {
-   "title": "مذكرة رابعه ابتدائي ( 10)",
-   "author": "",
-   "type": "prose",
-   "bytes": 104422,
-   "path": "prose/مذكرة رابعه ابتدائي ( 10).txt",
-   "source_catalog": "https://archive.org/details/10_20240117_20240117_1513",
    "title_source": "catalog"
   },
   {
@@ -1397,15 +1037,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "الأزمة المالية الجذور والأسباب والآفاق – د. بوعشة مبارك 1760",
-   "author": "",
-   "type": "prose",
-   "bytes": 82635,
-   "path": "prose/الأزمة المالية الجذور والأسباب والآفاق – د. بوعشة مبارك 1760.txt",
-   "source_catalog": "https://archive.org/details/0914-.pdf1760",
-   "title_source": "catalog"
-  },
-  {
    "title": "أثر تكنولوجيا المعلومات و الاتصالات على النمو الاقتصادي في الدول العربية مجدي الشوربجي 507",
    "author": "",
    "type": "prose",
@@ -1413,15 +1044,6 @@
    "path": "prose/أثر تكنولوجيا المعلومات و الاتصالات على النمو الاقتصادي في الدول العربية مجدي الشوربجي 507.txt",
    "source_catalog": "https://archive.org/details/0257pdf507",
    "title_source": "catalog"
-  },
-  {
-   "title": "تحضير الصف الاول الثانوي 2018ترم اول",
-   "author": "",
-   "type": "prose",
-   "bytes": 80731,
-   "path": "prose/تحضير الصف الاول الثانوي 2018ترم اول.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "لغة انجليزية 1 اعدادي ترم 1 مذكرة 2 ذاكرولي",
@@ -1439,15 +1061,6 @@
    "bytes": 75416,
    "path": "prose/أثر آليات العولمة عل الفساد الاداري و المالي في الدول العربية تحليل نظري وكمي 456.txt",
    "source_catalog": "https://archive.org/details/0230pdf456",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الصف الخامس ترم اول 1",
-   "author": "",
-   "type": "prose",
-   "bytes": 74861,
-   "path": "prose/الصف الخامس ترم اول 1.txt",
-   "source_catalog": "https://archive.org/details/1_20230910_20230910_1110",
    "title_source": "catalog"
   },
   {
@@ -1469,24 +1082,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "إدارة علاقة العملاء نموذج لتطبيقات ذكاء الأعمال في المنظمات مانع فاطمة 863",
-   "author": "",
-   "type": "prose",
-   "bytes": 70636,
-   "path": "prose/إدارة علاقة العملاء نموذج لتطبيقات ذكاء الأعمال في المنظمات مانع فاطمة 863.txt",
-   "source_catalog": "https://archive.org/details/0443pdf863",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الصف الرابع ترم اول 1",
-   "author": "",
-   "type": "prose",
-   "bytes": 70395,
-   "path": "prose/الصف الرابع ترم اول 1.txt",
-   "source_catalog": "https://archive.org/details/1_20230910_20230910_1157",
-   "title_source": "catalog"
-  },
-  {
    "title": "الانترنت البنية التحتية للتجارة الالكترونية هارون بوالفول وبوزيان رحماني جمال 2289",
    "author": "",
    "type": "prose",
@@ -1496,30 +1091,12 @@
    "title_source": "catalog"
   },
   {
-   "title": "قنبلة الموسم 2018 ترم",
-   "author": "",
-   "type": "prose",
-   "bytes": 65870,
-   "path": "prose/قنبلة الموسم 2018 ترم.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "أثر تكنولوجيا المعلومات على إتخاذ القرارات 503",
    "author": "",
    "type": "prose",
    "bytes": 62418,
    "path": "prose/أثر تكنولوجيا المعلومات على إتخاذ القرارات 503.txt",
    "source_catalog": "https://archive.org/details/0255pdf503",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الابداع المعرفي ودوره في تحقيق تنمية مستدامة 1487",
-   "author": "",
-   "type": "prose",
-   "bytes": 63502,
-   "path": "prose/الابداع المعرفي ودوره في تحقيق تنمية مستدامة 1487.txt",
-   "source_catalog": "https://archive.org/details/0768pdf1487",
    "title_source": "catalog"
   },
   {
@@ -1568,15 +1145,6 @@
    "title_source": "filename"
   },
   {
-   "title": "الأزمة المالية العالمية 2008 جذورها و تداعياتها ساعد مرابط 1780",
-   "author": "",
-   "type": "prose",
-   "bytes": 56288,
-   "path": "prose/الأزمة المالية العالمية 2008 جذورها و تداعياتها ساعد مرابط 1780.txt",
-   "source_catalog": "https://archive.org/details/09242008pdf1780",
-   "title_source": "catalog"
-  },
-  {
    "title": "أسس إدارة المعرفة و استراتيجيتها التكنولوجيه 1161",
    "author": "",
    "type": "prose",
@@ -1604,15 +1172,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "إدارة المعرفة و تنمية رأس المال الفكري للمؤسسة 833",
-   "author": "",
-   "type": "prose",
-   "bytes": 48295,
-   "path": "prose/إدارة المعرفة و تنمية رأس المال الفكري للمؤسسة 833.txt",
-   "source_catalog": "https://archive.org/details/0426pdf833",
-   "title_source": "catalog"
-  },
-  {
    "title": "Tech. 05 T 1 2023 Mehwar 1 L 1 4",
    "author": "",
    "type": "prose",
@@ -1631,33 +1190,6 @@
    "title_source": "catalog"
   },
   {
-   "title": "أثر نظام معلومات الموارد البشرية في اقتصاد المعرفة معراج هواري 555",
-   "author": "",
-   "type": "prose",
-   "bytes": 43613,
-   "path": "prose/أثر نظام معلومات الموارد البشرية في اقتصاد المعرفة معراج هواري 555.txt",
-   "source_catalog": "https://archive.org/details/0281pdf555",
-   "title_source": "catalog"
-  },
-  {
-   "title": "الأمن المعلوماتي في ظل التجارة الالكترونية عدمان مريزق و بوقلاشي عماد 2271",
-   "author": "",
-   "type": "prose",
-   "bytes": 42156,
-   "path": "prose/الأمن المعلوماتي في ظل التجارة الالكترونية عدمان مريزق و بوقلاشي عماد 2271.txt",
-   "source_catalog": "https://archive.org/details/1187pdf2271",
-   "title_source": "catalog"
-  },
-  {
-   "title": "نماذج امتحانات اولى اعدادي ترم تاني 2017و 2018 و 2019",
-   "author": "",
-   "type": "prose",
-   "bytes": 41855,
-   "path": "prose/نماذج امتحانات اولى اعدادي ترم تاني 2017و 2018 و 2019.txt",
-   "source_catalog": "",
-   "title_source": "filename"
-  },
-  {
    "title": "بنك اسئلة اولى اعدادى ترم ثانى 2018 2019",
    "author": "",
    "type": "prose",
@@ -1665,24 +1197,6 @@
    "path": "prose/بنك اسئلة اولى اعدادى ترم ثانى 2018 2019.txt",
    "source_catalog": "",
    "title_source": "filename"
-  },
-  {
-   "title": "رقمنة الخط العربي ودوره في تحقيق المخطوطات مشاريع تقنية وتحديات بشرية",
-   "author": "",
-   "type": "prose",
-   "bytes": 39644,
-   "path": "prose/رقمنة الخط العربي ودوره في تحقيق المخطوطات مشاريع تقنية وتحديات بشرية.txt",
-   "source_catalog": "https://archive.org/details/13_20210628_202106",
-   "title_source": "catalog"
-  },
-  {
-   "title": "ثاني ع ترم 1 محمود يس",
-   "author": "",
-   "type": "prose",
-   "bytes": 39113,
-   "path": "prose/ثاني ع ترم 1 محمود يس.txt",
-   "source_catalog": "https://archive.org/details/1_20220830_20220830_1135",
-   "title_source": "catalog"
   },
   {
    "title": "اشكالية قياس رأس المال الفكري آيت زيان كمال ،عدوكة لخضر، عدوكة بوقلي زهرة،بن أعبيزة دحو 1266",
@@ -1712,15 +1226,6 @@
    "title_source": "filename"
   },
   {
-   "title": "اول ع ت 1 محمود يس",
-   "author": "",
-   "type": "prose",
-   "bytes": 34584,
-   "path": "prose/اول ع ت 1 محمود يس.txt",
-   "source_catalog": "https://archive.org/details/1_20220827_20220827_1447",
-   "title_source": "catalog"
-  },
-  {
    "title": "رقمنة ملايين الكتب في الغرب",
    "author": "",
    "type": "prose",
@@ -1728,15 +1233,6 @@
    "path": "prose/رقمنة ملايين الكتب في الغرب.txt",
    "source_catalog": "https://archive.org/details/10_20210628_20210628_0936",
    "title_source": "catalog"
-  },
-  {
-   "title": "تحضير عرضى كامل تانية اعدادى تيرم اول 2017",
-   "author": "",
-   "type": "prose",
-   "bytes": 32883,
-   "path": "prose/تحضير عرضى كامل تانية اعدادى تيرم اول 2017.txt",
-   "source_catalog": "",
-   "title_source": "filename"
   },
   {
    "title": "الادارة الالكترونية للموارد البشرية لمين علوطي 1650",
